@@ -1,0 +1,4898 @@
+{
+  "meta": {},
+  "market_research": {
+    "success": true,
+    "markdown": "## 📊 市场调研：r36s（US）\n\n### 核心词趋势\n\n| 指标 | 数值 |\n|:-----|-----:|\n| 最新月搜索量 | 31,126 |\n| 购买率 | 1.04% |\n| 同比增长 | -26.6% |\n| 近三月增长 | -19.7% |\n| 词起量月份 | 2023-11 |\n\n### 市场概览（ASIN 池样本）\n\n- 抓取 ASIN 数：50 \n- 价格带：$11.83 ~ $239.99（中位数 $126.99）\n- 平均评分：4.662\n- 品牌分布 Top5：FH Menswear(25)、PAIYULE(10)、FINGEREVO(6)、Samsung(4)、ATOTO(1)\n\n### 商品池样本（按相关性排序）\n\n| # | ASIN | 标题 | 价格 | 评分 | 评论数 |\n|:-:|:-----|:-----|-----:|-----:|-----:|\n| 1 | B0FL3VMKLH | Samsung 27&quot; Essential S3 (S36GD) Cu | 178.49 | 4.5 | 2583 |\n| 2 | B0DB9Q5G3R | Samsung 27&quot; Essential S3 (S36GD) Se | 109.99 | 4.5 | 2583 |\n| 3 | B0DB995J8X | Samsung 24&quot; Essential S3 (S36GD) Se | 99.99 | 4.5 | 2583 |\n| 4 | B0HFB3PSDL | Samsung 27&quot; Essential S3 (S36GD) Se | 97.99 | 4.5 | 2583 |\n| 5 | B0C5J8XZ7P | ATOTO S8 8-Core 7inch Android Double Din | 237.41 | 4.1 | 158 |\n| 6 | B0GTY4C3HW | R36S-Handheld Game Console with Portble  | 59.99 | 3.6 | 409 |\n| 7 | B0DNYT8DRN | R36S Handheld Game Console with Portable | 59.99 | 3.6 | 409 |\n| 8 | B0DH4SL19X | R36S Handheld Game Console with Portable | 59.99 | 3.6 | 409 |\n| 9 | B0GTY8MS5M | R36S-Handheld Game Console with Portable | 59.99 | 3.6 | 409 |\n| 10 | B0DH4TYR92 | R36S Handheld Game Console with Portable | 59.99 | 3.6 | 409 |\n\n### 头部商品评论样本（供 Agent 做主题归纳）\n\n**B0FL3VMKLH**（返回 30 条（库存 46 条；采集状态 STALE；覆盖 2026-05-06 ~ 2026-10-26））：\n- [5星] Great quality.  The 27\" curved is perfect for opening dual w\n- [5星 [Vine]] I ordered this monitor to use on my deck for watching TV. I \n- [5星] Just what I expected an excellent curved screen for an incre\n- [1星] No se escucha 😔\n- [1星] I bought one and used it very lightly with my MacBook Air. D\n- [5星] Yes very good product. I love my monitor\n- [5星] Muy buen monitor\n- [4星] This is my second monitor of its kind. I really like it. I u\n\n**B0DB9Q5G3R**（返回 30 条（库存 46 条；采集状态 STALE；覆盖 2026-05-06 ~ 2026-10-26））：\n- [5星] Great quality.  The 27\" curved is perfect for opening dual w\n- [5星 [Vine]] I ordered this monitor to use on my deck for watching TV. I \n- [5星] Just what I expected an excellent curved screen for an incre\n- [1星] No se escucha 😔\n- [1星] I bought one and used it very lightly with my MacBook Air. D\n- [5星] Yes very good product. I love my monitor\n- [5星] Muy buen monitor\n- [4星] This is my second monitor of its kind. I really like it. I u\n\n\n---\n💰 卖家精灵额度：本次共扣 6 次，剩余 3880 次",
+    "data": {
+      "keyword": "r36s",
+      "marketplace": "US",
+      "trend": {
+        "series": {
+          "searchVolume": [
+            {
+              "date": "2023-11",
+              "value": 8327
+            },
+            {
+              "date": "2023-12",
+              "value": 15838
+            },
+            {
+              "date": "2024-01",
+              "value": 17903
+            },
+            {
+              "date": "2024-02",
+              "value": 16424
+            },
+            {
+              "date": "2024-03",
+              "value": 20746
+            },
+            {
+              "date": "2024-04",
+              "value": 18498
+            },
+            {
+              "date": "2024-05",
+              "value": 19249
+            },
+            {
+              "date": "2024-06",
+              "value": 21458
+            },
+            {
+              "date": "2024-07",
+              "value": 19995
+            },
+            {
+              "date": "2024-08",
+              "value": 26851
+            },
+            {
+              "date": "2024-09",
+              "value": 36803
+            },
+            {
+              "date": "2024-10",
+              "value": 46143
+            },
+            {
+              "date": "2024-11",
+              "value": 46275
+            },
+            {
+              "date": "2024-12",
+              "value": 56182
+            },
+            {
+              "date": "2025-01",
+              "value": 55662
+            },
+            {
+              "date": "2025-02",
+              "value": 59287
+            },
+            {
+              "date": "2025-03",
+              "value": 55198
+            },
+            {
+              "date": "2025-04",
+              "value": 45521
+            },
+            {
+              "date": "2025-05",
+              "value": 41040
+            },
+            {
+              "date": "2025-06",
+              "value": 45960
+            },
+            {
+              "date": "2025-07",
+              "value": 43905
+            },
+            {
+              "date": "2025-08",
+              "value": 44589
+            },
+            {
+              "date": "2025-09",
+              "value": 37898
+            },
+            {
+              "date": "2025-10",
+              "value": 42418
+            },
+            {
+              "date": "2025-11",
+              "value": 70259
+            },
+            {
+              "date": "2025-12",
+              "value": 73804
+            },
+            {
+              "date": "2026-01",
+              "value": 49579
+            },
+            {
+              "date": "2026-02",
+              "value": 39680
+            },
+            {
+              "date": "2026-03",
+              "value": 34999
+            },
+            {
+              "date": "2026-04",
+              "value": 31816
+            },
+            {
+              "date": "2026-05",
+              "value": 33753
+            },
+            {
+              "date": "2026-06",
+              "value": 29377
+            },
+            {
+              "date": "2026-07",
+              "value": 32365
+            },
+            {
+              "date": "2026-08",
+              "value": 31307
+            },
+            {
+              "date": "2026-09",
+              "value": 38754
+            },
+            {
+              "date": "2026-10",
+              "value": 31126
+            }
+          ],
+          "purchaseVolume": [
+            {
+              "date": "2023-11",
+              "value": 745
+            },
+            {
+              "date": "2023-12",
+              "value": 1390
+            },
+            {
+              "date": "2024-01",
+              "value": 1537
+            },
+            {
+              "date": "2024-02",
+              "value": 2148
+            },
+            {
+              "date": "2024-03",
+              "value": 2159
+            },
+            {
+              "date": "2024-04",
+              "value": 1810
+            },
+            {
+              "date": "2024-05",
+              "value": 546
+            },
+            {
+              "date": "2024-06",
+              "value": 714
+            },
+            {
+              "date": "2024-07",
+              "value": 559
+            },
+            {
+              "date": "2024-08",
+              "value": 784
+            },
+            {
+              "date": "2024-09",
+              "value": 1111
+            },
+            {
+              "date": "2024-10",
+              "value": 1245
+            },
+            {
+              "date": "2024-11",
+              "value": 342
+            },
+            {
+              "date": "2024-12",
+              "value": 415
+            },
+            {
+              "date": "2025-01",
+              "value": 411
+            },
+            {
+              "date": "2025-02",
+              "value": 438
+            },
+            {
+              "date": "2025-03",
+              "value": 408
+            },
+            {
+              "date": "2025-04",
+              "value": 473
+            },
+            {
+              "date": "2025-05",
+              "value": 426
+            },
+            {
+              "date": "2025-06",
+              "value": 477
+            },
+            {
+              "date": "2025-07",
+              "value": 456
+            },
+            {
+              "date": "2025-08",
+              "value": 1573
+            },
+            {
+              "date": "2025-09",
+              "value": 992
+            },
+            {
+              "date": "2025-10",
+              "value": 441
+            },
+            {
+              "date": "2025-11",
+              "value": 730
+            },
+            {
+              "date": "2025-12",
+              "value": 767
+            },
+            {
+              "date": "2026-01",
+              "value": 515
+            },
+            {
+              "date": "2026-02",
+              "value": 412
+            },
+            {
+              "date": "2026-03",
+              "value": 363
+            },
+            {
+              "date": "2026-04",
+              "value": 330
+            },
+            {
+              "date": "2026-05",
+              "value": 351
+            },
+            {
+              "date": "2026-06",
+              "value": 305
+            },
+            {
+              "date": "2026-07",
+              "value": 336
+            },
+            {
+              "date": "2026-08",
+              "value": 325
+            },
+            {
+              "date": "2026-09",
+              "value": 403
+            },
+            {
+              "date": "2026-10",
+              "value": 323
+            }
+          ],
+          "purchaseRate": [
+            {
+              "date": "2023-11",
+              "value": 0.0895
+            },
+            {
+              "date": "2023-12",
+              "value": 0.0878
+            },
+            {
+              "date": "2024-01",
+              "value": 0.0859
+            },
+            {
+              "date": "2024-02",
+              "value": 0.1308
+            },
+            {
+              "date": "2024-03",
+              "value": 0.1041
+            },
+            {
+              "date": "2024-04",
+              "value": 0.0979
+            },
+            {
+              "date": "2024-05",
+              "value": 0.0284
+            },
+            {
+              "date": "2024-06",
+              "value": 0.0333
+            },
+            {
+              "date": "2024-07",
+              "value": 0.028
+            },
+            {
+              "date": "2024-08",
+              "value": 0.0292
+            },
+            {
+              "date": "2024-09",
+              "value": 0.0302
+            },
+            {
+              "date": "2024-10",
+              "value": 0.027
+            },
+            {
+              "date": "2024-11",
+              "value": 0.0074
+            },
+            {
+              "date": "2024-12",
+              "value": 0.0074
+            },
+            {
+              "date": "2025-01",
+              "value": 0.0074
+            },
+            {
+              "date": "2025-02",
+              "value": 0.0074
+            },
+            {
+              "date": "2025-03",
+              "value": 0.0074
+            },
+            {
+              "date": "2025-04",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-05",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-06",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-07",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-08",
+              "value": 0.0353
+            },
+            {
+              "date": "2025-09",
+              "value": 0.0262
+            },
+            {
+              "date": "2025-10",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-11",
+              "value": 0.0104
+            },
+            {
+              "date": "2025-12",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-01",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-02",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-03",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-04",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-05",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-06",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-07",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-08",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-09",
+              "value": 0.0104
+            },
+            {
+              "date": "2026-10",
+              "value": 0.0104
+            }
+          ],
+          "yearlyGrowth": [
+            {
+              "date": "2023-11",
+              "value": 0.0
+            },
+            {
+              "date": "2023-12",
+              "value": 0.0
+            },
+            {
+              "date": "2024-01",
+              "value": 0.0
+            },
+            {
+              "date": "2024-02",
+              "value": 0.0
+            },
+            {
+              "date": "2024-03",
+              "value": 0.0
+            },
+            {
+              "date": "2024-04",
+              "value": 0.0
+            },
+            {
+              "date": "2024-05",
+              "value": 0.0
+            },
+            {
+              "date": "2024-06",
+              "value": 0.0
+            },
+            {
+              "date": "2024-07",
+              "value": 0.0
+            },
+            {
+              "date": "2024-08",
+              "value": 0.0
+            },
+            {
+              "date": "2024-09",
+              "value": 0.0
+            },
+            {
+              "date": "2024-10",
+              "value": 0.0
+            },
+            {
+              "date": "2024-11",
+              "value": 4.5572
+            },
+            {
+              "date": "2024-12",
+              "value": 2.5473
+            },
+            {
+              "date": "2025-01",
+              "value": 2.1091
+            },
+            {
+              "date": "2025-02",
+              "value": 2.6098
+            },
+            {
+              "date": "2025-03",
+              "value": 1.6607
+            },
+            {
+              "date": "2025-04",
+              "value": 1.4609
+            },
+            {
+              "date": "2025-05",
+              "value": 1.1321
+            },
+            {
+              "date": "2025-06",
+              "value": 1.1419
+            },
+            {
+              "date": "2025-07",
+              "value": 1.1958
+            },
+            {
+              "date": "2025-08",
+              "value": 0.6606
+            },
+            {
+              "date": "2025-09",
+              "value": 0.0298
+            },
+            {
+              "date": "2025-10",
+              "value": -0.0807
+            },
+            {
+              "date": "2025-11",
+              "value": 0.5183
+            },
+            {
+              "date": "2025-12",
+              "value": 0.3137
+            },
+            {
+              "date": "2026-01",
+              "value": -0.1093
+            },
+            {
+              "date": "2026-02",
+              "value": -0.3307
+            },
+            {
+              "date": "2026-03",
+              "value": -0.3659
+            },
+            {
+              "date": "2026-04",
+              "value": -0.3011
+            },
+            {
+              "date": "2026-05",
+              "value": -0.1776
+            },
+            {
+              "date": "2026-06",
+              "value": -0.3608
+            },
+            {
+              "date": "2026-07",
+              "value": -0.2628
+            },
+            {
+              "date": "2026-08",
+              "value": -0.2979
+            },
+            {
+              "date": "2026-09",
+              "value": 0.0226
+            },
+            {
+              "date": "2026-10",
+              "value": -0.2662
+            }
+          ],
+          "threeMonthGrowth": [
+            {
+              "date": "2023-11",
+              "value": 0.0
+            },
+            {
+              "date": "2023-12",
+              "value": 0.0
+            },
+            {
+              "date": "2024-01",
+              "value": 0.0
+            },
+            {
+              "date": "2024-02",
+              "value": -0.0826
+            },
+            {
+              "date": "2024-03",
+              "value": -0.0826
+            },
+            {
+              "date": "2024-04",
+              "value": -0.1084
+            },
+            {
+              "date": "2024-05",
+              "value": -0.1084
+            },
+            {
+              "date": "2024-06",
+              "value": -0.1084
+            },
+            {
+              "date": "2024-07",
+              "value": -0.0682
+            },
+            {
+              "date": "2024-08",
+              "value": -0.0682
+            },
+            {
+              "date": "2024-09",
+              "value": -0.0682
+            },
+            {
+              "date": "2024-10",
+              "value": 0.2538
+            },
+            {
+              "date": "2024-11",
+              "value": 0.0029
+            },
+            {
+              "date": "2024-12",
+              "value": 0.0029
+            },
+            {
+              "date": "2025-01",
+              "value": -0.0093
+            },
+            {
+              "date": "2025-02",
+              "value": -0.0093
+            },
+            {
+              "date": "2025-03",
+              "value": -0.069
+            },
+            {
+              "date": "2025-04",
+              "value": -0.1753
+            },
+            {
+              "date": "2025-05",
+              "value": -0.1753
+            },
+            {
+              "date": "2025-06",
+              "value": -0.1753
+            },
+            {
+              "date": "2025-07",
+              "value": -0.0984
+            },
+            {
+              "date": "2025-08",
+              "value": -0.0447
+            },
+            {
+              "date": "2025-09",
+              "value": -0.1501
+            },
+            {
+              "date": "2025-10",
+              "value": -0.1501
+            },
+            {
+              "date": "2025-11",
+              "value": -0.1501
+            },
+            {
+              "date": "2025-12",
+              "value": 0.0505
+            },
+            {
+              "date": "2026-01",
+              "value": -0.3282
+            },
+            {
+              "date": "2026-02",
+              "value": -0.3282
+            },
+            {
+              "date": "2026-03",
+              "value": -0.3282
+            },
+            {
+              "date": "2026-04",
+              "value": -0.1997
+            },
+            {
+              "date": "2026-05",
+              "value": -0.118
+            },
+            {
+              "date": "2026-06",
+              "value": -0.1296
+            },
+            {
+              "date": "2026-07",
+              "value": -0.1296
+            },
+            {
+              "date": "2026-08",
+              "value": -0.1296
+            },
+            {
+              "date": "2026-09",
+              "value": -0.0327
+            },
+            {
+              "date": "2026-10",
+              "value": -0.1968
+            }
+          ]
+        },
+        "date_range": {
+          "startDate": "2023-11",
+          "endDate": "2026-10"
+        }
+      },
+      "market_stats": {
+        "count": 50,
+        "price_min": 11.83,
+        "price_median": 126.99,
+        "price_max": 239.99,
+        "avg_rating": 4.662,
+        "top_brands": [
+          [
+            "FH Menswear",
+            25
+          ],
+          [
+            "PAIYULE",
+            10
+          ],
+          [
+            "FINGEREVO",
+            6
+          ],
+          [
+            "Samsung",
+            4
+          ],
+          [
+            "ATOTO",
+            1
+          ]
+        ],
+        "launch_months": [],
+        "total_sales_sample": 38286
+      },
+      "products": [
+        {
+          "asin": "B0FL3VMKLH",
+          "availableDate": "2025-08-06",
+          "averagePrice": 178.49,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "Samsung",
+          "brandUrl": "/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0FL3VMKLH&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 327,
+          "bsrCr": 59.53,
+          "bsrCv": 531,
+          "bsrId": "electronics",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SB",
+          "fba": 20.46,
+          "fulfillment": "FBM",
+          "highlight": "100Hz, Game Mode, Advanced Eye Comfort, HDMI and D-sub Ports (LS27D366GANXZA)",
+          "imageUrl": "https://m.media-amazon.com/images/I/41jhzxOMIgL._AC_US200_.jpg",
+          "monthlyRevenue": 999722.5,
+          "monthlySales": 5601,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:1292115011",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Monitors",
+          "parent": "B0H2M37Q25",
+          "pkgDimensionType": "SB",
+          "pkgDimensions": "27 x 17.4 x 6.8 inches",
+          "pkgWeight": "12.95 pounds",
+          "price": 178.49,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 391,
+          "ratingsRate": 6.98,
+          "reviewCount": 2583,
+          "salesGrowth": 91.07,
+          "sellerId": "A1N4KV3972AKQ6",
+          "sellerName": "Square Four (SN recorded)",
+          "sellerNation": "US",
+          "sellers": 6,
+          "sku": "Size: 27 inches (LS27D36CGANXZA)",
+          "subcategories": [
+            {
+              "code": "1292115011",
+              "label": "Computer Monitors",
+              "rank": 10
+            }
+          ],
+          "title": "Samsung 27&quot; Essential S3 (S36GD) Curved Monitor - FHD, 1800R Curved Screen, 100Hz, Eye Saver Mode, Game Mode, HDMI D-sub, LS27D36CGANXZA"
+        },
+        {
+          "amzSales": 329970.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0DB9Q5G3R",
+          "availableDate": "2024-08-14",
+          "averagePrice": 123.26,
+          "badges": [
+            "AMAZONS_CHOICE",
+            "NEW_RELEASE"
+          ],
+          "bestSellingVariant": true,
+          "brand": "Samsung",
+          "brandUrl": "/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0DB9Q5G3R&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 327,
+          "bsrCr": 59.53,
+          "bsrCv": 531,
+          "bsrId": "electronics",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SB",
+          "fba": 20.86,
+          "fulfillment": "FBA",
+          "highlight": "100Hz, Game Mode, Advanced Eye Comfort, HDMI and D-sub Ports (LS27D366GANXZA)",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/619WSKm18ZL._AC_US200_.jpg",
+          "monthlyRevenue": 616054.0,
+          "monthlySales": 5601,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:1292115011",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Monitors",
+          "parent": "B0H2M37Q25",
+          "pkgDimensionType": "SB",
+          "pkgDimensions": "27 x 17.3 x 7 inches",
+          "pkgWeight": "12.75 pounds",
+          "price": 109.99,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 391,
+          "ratingsRate": 6.98,
+          "reviewCount": 2583,
+          "salesGrowth": 91.07,
+          "sellerId": "A245GMXHBSBS5M",
+          "sellerName": "Amazon",
+          "sellerNation": "US",
+          "sellers": 8,
+          "sku": "Size: 27 inches (LS27D366GANXZA)",
+          "subcategories": [
+            {
+              "code": "1292115011",
+              "label": "Computer Monitors",
+              "rank": 10
+            }
+          ],
+          "title": "Samsung 27&quot; Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor"
+        },
+        {
+          "amzSales": 49995.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0DB995J8X",
+          "availableDate": "2024-08-02",
+          "averagePrice": 99.99,
+          "badges": [
+            "AMAZONS_CHOICE",
+            "NEW_RELEASE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "Samsung",
+          "brandUrl": "/stores/Samsung/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB?lp_asin=B0DB995J8X&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 327,
+          "bsrCr": 59.53,
+          "bsrCv": 531,
+          "bsrId": "electronics",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SB",
+          "fba": 15.18,
+          "fulfillment": "FBA",
+          "highlight": "100Hz, Game Mode, Advanced Eye Comfort, HDMI and D-sub Ports (LS24D366GANXZA)",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41qhRNlnEoL._AC_US200_.jpg",
+          "monthlyRevenue": 560044.0,
+          "monthlySales": 5601,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:1292115011",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Monitors",
+          "parent": "B0H2M37Q25",
+          "pkgDimensionType": "SB",
+          "pkgDimensions": "24 x 15.3 x 6.4 inches",
+          "pkgWeight": "10.42 pounds",
+          "price": 99.99,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 391,
+          "ratingsRate": 6.98,
+          "reviewCount": 2583,
+          "salesGrowth": 91.07,
+          "sellerId": "A13BNE3P7C8THK",
+          "sellerName": "Amazon",
+          "sellerNation": "US",
+          "sellers": 4,
+          "sku": "Size: 24 inches (LS24D366GANXZA)",
+          "subcategories": [
+            {
+              "code": "1292115011",
+              "label": "Computer Monitors",
+              "rank": 10
+            }
+          ],
+          "title": "Samsung 24&quot; Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor"
+        },
+        {
+          "amzSales": 391960.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0HFB3PSDL",
+          "availableDate": "2026-08-15",
+          "averagePrice": 97.99,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "Samsung",
+          "bsr": 327,
+          "bsrCr": 59.53,
+          "bsrCv": 531,
+          "bsrId": "electronics",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SB",
+          "fba": 20.86,
+          "fulfillment": "FBA",
+          "highlight": "100Hz, Game Mode, Advanced Eye Comfort, HDMI and D-sub Ports (LS27D36DGANXZA)",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/31bCE8iDxRL._AC_US200_.jpg",
+          "monthlyRevenue": 548842.0,
+          "monthlySales": 5601,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:1292115011",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Monitors",
+          "parent": "B0H2M37Q25",
+          "pkgDimensionType": "SB",
+          "pkgDimensions": "27 x 17 x 7 inches",
+          "pkgWeight": "13.1 pounds",
+          "price": 97.99,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 391,
+          "ratingsRate": 6.98,
+          "reviewCount": 2583,
+          "salesGrowth": 91.07,
+          "sellerName": "Amazon",
+          "sellerNation": "US",
+          "sellers": 3,
+          "sku": "Size: 27 inch",
+          "subcategories": [
+            {
+              "code": "1292115011",
+              "label": "Computer Monitors",
+              "rank": 10
+            }
+          ],
+          "title": "Samsung 27&quot; Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor"
+        },
+        {
+          "asin": "B0C5J8XZ7P",
+          "availableDate": "2023-07-21",
+          "averagePrice": 237.41,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "ATOTO",
+          "brandUrl": "/stores/ATOTO/page/3F24B72E-8585-4420-ACBF-C1DCEE13B9E5?lp_asin=B0C5J8XZ7P&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 19551,
+          "bsrCr": 58.03,
+          "bsrCv": 27027,
+          "bsrId": "electronics",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 8.12,
+          "fulfillment": "FBA",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41WHUlbNDTL._AC_US200_.jpg",
+          "monthlyRevenue": 28251.79,
+          "monthlySales": 119,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:3248684011:1077068:226184:10980601",
+          "nodeLabelPath": "Electronics:Car & Vehicle Electronics:Car Electronics:Car Audio:Car Stereo Receivers",
+          "parent": "B0GNLGQN99",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "9 x 5.9 x 5.7 inches",
+          "pkgWeight": "3.06 pounds",
+          "price": 237.41,
+          "primePrice": -1.0,
+          "rating": 4.1,
+          "ratingDelta": 0,
+          "ratingsCv": 7,
+          "ratingsRate": 5.88,
+          "reviewCount": 158,
+          "salesGrowth": 8.74,
+          "sellerId": "A2UWAGE4NYLER5",
+          "sellerName": "AutoSmartHK",
+          "sellerNation": "HK",
+          "sellers": 1,
+          "sku": "Size: 7\"",
+          "subcategories": [
+            {
+              "code": "10980601",
+              "label": "Car Audio Receivers",
+              "rank": 111
+            }
+          ],
+          "title": "ATOTO S8 8-Core 7inch Android Double Din Car Stereo, Wireless CarPlay &amp; Android Auto, 4G LTE, 4G+64G, F&amp;R Dash Cam Inputs, Dual Bluetooth, 36-EQ DSP, SCVC&amp;HD LRV&amp;SWC, AI Chat&amp;GPS Tracking, S8G2A74MS"
+        },
+        {
+          "amzUnitDate": "2026-10-13",
+          "asin": "B0GTY4C3HW",
+          "availableDate": "2026-04-17",
+          "averagePrice": 59.99,
+          "bestSellingVariant": false,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0GTY4C3HW&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51iX7AVc+mL._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.6 x 4.5 x 2.4 inches",
+          "pkgWeight": "0.77 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Yellow",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S-Handheld Game Console with Portble Case Yellow"
+        },
+        {
+          "asin": "B0DNYT8DRN",
+          "availableDate": "2024-12-09",
+          "averagePrice": 59.99,
+          "bestSellingVariant": false,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0DNYT8DRN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41qqrtM719L._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.8 x 4.5 x 2.1 inches",
+          "pkgWeight": "0.77 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Pure White",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S Handheld Game Console with Portable Case Pure White"
+        },
+        {
+          "amzSales": 2999.5,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0DH4SL19X",
+          "availableDate": "2024-09-26",
+          "averagePrice": 59.99,
+          "bestSellingVariant": false,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0DH4SL19X&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://m.media-amazon.com/images/I/41N4Z81hWxL._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.7 x 4.4 x 2.2 inches",
+          "pkgWeight": "0.79 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Black Transparent",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S Handheld Game Console with Portable Case Black Transparent"
+        },
+        {
+          "amzUnitDate": "2026-10-13",
+          "asin": "B0GTY8MS5M",
+          "availableDate": "2026-04-17",
+          "averagePrice": 59.99,
+          "bestSellingVariant": false,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0GTY8MS5M&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41jsW4BqjgL._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.6 x 4.4 x 2.2 inches",
+          "pkgWeight": "0.79 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: White",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S-Handheld Game Console with Portable Case White"
+        },
+        {
+          "amzSales": 2999.5,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0DH4TYR92",
+          "availableDate": "2024-09-26",
+          "averagePrice": 59.99,
+          "bestSellingVariant": false,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0DH4TYR92&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61AaSRyCoSL._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.7 x 4.4 x 2.2 inches",
+          "pkgWeight": "0.79 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Purple Transparent",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S Handheld Game Console with Portable Case Purple Transparent"
+        },
+        {
+          "amzSales": 5999.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0GSV2PL2C",
+          "availableDate": "2026-04-17",
+          "averagePrice": 59.99,
+          "bestSellingVariant": true,
+          "brand": "FINGEREVO",
+          "brandUrl": "/stores/FINGEREVOKnowGamesBetter/page/CC81396B-D055-4978-928F-22BC8BAA384C?lp_asin=B0GSV2PL2C&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 33700,
+          "bsrCr": 10.92,
+          "bsrCv": 4131,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 5.44,
+          "fulfillment": "FBA",
+          "highlight": "r36s 3.5-in 640*480 IPS OCA Screen 3200mAh Opensource System RK3326 Hand-held Retro Video Games Emulator 64GBver.",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61l562Obw2L._AC_US200_.jpg",
+          "monthlyRevenue": 24175.97,
+          "monthlySales": 403,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:166164011:166201011",
+          "nodeLabelPath": "Toys & Games:Kids' Electronics:Plug & Play Video Games",
+          "parent": "B0HD6NBTVJ",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.7 x 4.6 x 2.1 inches",
+          "pkgWeight": "0.84 pounds",
+          "price": 59.99,
+          "primePrice": -1.0,
+          "rating": 3.6,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 3.47,
+          "reviewCount": 409,
+          "salesGrowth": 24.73,
+          "sellerId": "A1P9RMV9KR08YI",
+          "sellerName": "FINGEREVO",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Transparent Blue",
+          "subcategories": [
+            {
+              "code": "166201011",
+              "label": "Plug & Play Video Games",
+              "rank": 77
+            }
+          ],
+          "title": "R36S-Handheld Game Console with Portable Case Transparent Blue"
+        },
+        {
+          "asin": "B06Y667P7J",
+          "availableDate": "2017-12-26",
+          "averagePrice": 0.0,
+          "bestSellingVariant": true,
+          "brand": "Dentsing",
+          "brandUrl": "/stores/Dentsing/page/B84A61C2-A5C4-4A30-9251-E98F4CC8F5FE?lp_asin=B06Y667P7J&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 228,
+          "bsrCr": -0.44,
+          "bsrCv": -1,
+          "bsrId": "pc",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.47,
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/618wrG3R7OL._AC_US200_.jpg",
+          "monthlyRevenue": 16145.75,
+          "monthlySales": 425,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:3011391011:720576",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Laptop Accessories:Batteries",
+          "parent": "B06Y667P7J",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "9.7 x 3.2 x 1.5 inches",
+          "pkgWeight": "0.42 pounds",
+          "price": 37.99,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 96,
+          "salesGrowth": 17.6,
+          "sellerId": "ASW8P21QL7HO4",
+          "sellerName": "Dentsing",
+          "sellerNation": "CN",
+          "sellers": 2,
+          "subcategories": [
+            {
+              "code": "720576",
+              "label": "Laptop Batteries",
+              "rank": 40
+            }
+          ],
+          "title": "A31N1519 36Wh Laptop Battery Compatible with ASUS X540 X540S X540L X540LA X540LJ X540SA X540SC X540YA R540SA R540L Series Notebook 3ICR19/66 10.8V"
+        },
+        {
+          "amzSales": 631.5,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0GSQZZYBR",
+          "availableDate": "2026-10-18",
+          "averagePrice": 12.63,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0GSQZZYBR&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Orange",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51i2kI9uzJL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 13387.8,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "7.1 x 5.5 x 2.7 inches",
+          "pkgWeight": "0.68 pounds",
+          "price": 12.63,
+          "primePrice": 12.63,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Classic Red | Style: For R36max",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 592.0,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0D3HBXBDM",
+          "availableDate": "2025-01-29",
+          "averagePrice": 11.84,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HBXBDM&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, White",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41QlHbHjh6L._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Orange | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 1184.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0D3HB9QTC",
+          "availableDate": "2024-07-01",
+          "averagePrice": 11.84,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HB9QTC&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.36,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Blue",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41jtJQRF09L._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.4 x 4.7 x 2.2 inches",
+          "pkgWeight": "0.26 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Blue | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 592.0,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0D3HDZR32",
+          "availableDate": "2024-05-15",
+          "averagePrice": 11.84,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HDZR32&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Red",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41jMEJrv6lL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.4 x 4.8 x 2.3 inches",
+          "pkgWeight": "0.24 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Red | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "asin": "B0D3HBWWBQ",
+          "availableDate": "2024-05-15",
+          "averagePrice": 11.84,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HBWWBQ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Grey",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41kXSek6iHL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.5 x 4.8 x 2.4 inches",
+          "pkgWeight": "0.24 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Grey | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 1184.0,
+          "amzUnitDate": "2026-11-28",
+          "asin": "B0D3HFFTFF",
+          "availableDate": "2024-05-15",
+          "averagePrice": 11.84,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HFFTFF&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Rose Red",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41yIRuCgGQL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.2 x 5.2 x 2.3 inches",
+          "pkgWeight": "0.24 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Rose Red | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 1184.0,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0CJFRPGJ7",
+          "availableDate": "2023-10-30",
+          "averagePrice": 11.84,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0CJFRPGJ7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Purple",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ICTCjS6eL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.6 x 4.9 x 2.2 inches",
+          "pkgWeight": "0.26 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Purple | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "asin": "B0CJFT8NV1",
+          "availableDate": "2023-10-28",
+          "averagePrice": 11.84,
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0CJFT8NV1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.36,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Beige",
+          "imageUrl": "https://m.media-amazon.com/images/I/41xCDNuw6mL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12550.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.4 x 4.6 x 2 inches",
+          "pkgWeight": "0.24 pounds",
+          "price": 11.84,
+          "primePrice": 11.84,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 3,
+          "sku": "Color: Beige | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "amzSales": 1183.0,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0D3HD2KRQ",
+          "availableDate": "2024-05-15",
+          "averagePrice": 11.83,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0D3HD2KRQ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Hard EVA Shell, Handheld Console Storage, Accessory Pocket, Carry Handle, Case Only, For Gamers & Collectors, Green",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ZQ9XP5glL._SX200_SY200_CR,0,0,200,200_.jpg",
+          "monthlyRevenue": 12539.8,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.6 x 4.9 x 2.3 inches",
+          "pkgWeight": "0.22 pounds",
+          "price": 11.83,
+          "primePrice": 11.83,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Green | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "asin": "B0CRRKN8LN",
+          "availableDate": "2024-01-08",
+          "averagePrice": 79.99,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": false,
+          "brand": "Dreamflame",
+          "brandUrl": "/stores/Dreamflame/page/BC9C2667-25A0-4BAB-91F5-785A537E8E90?lp_asin=B0CRRKN8LN&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 218131,
+          "bsrCr": -1.55,
+          "bsrCv": -3319,
+          "bsrId": "home-garden",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LB",
+          "fba": 17.44,
+          "fulfillment": "FBA",
+          "imageUrl": "https://m.media-amazon.com/images/I/21uf6YwR-TL._AC_US200_.jpg",
+          "monthlyRevenue": 12238.47,
+          "monthlySales": 153,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "1055398:3206324011:1063284:17160390011:17160393011",
+          "nodeLabelPath": "Home & Kitchen:Heating, Cooling & Air Quality:Stoves & Fireplaces:Fireplaces:Electric Fireplaces",
+          "parent": "B09R1X7Q7B",
+          "pkgDimensionType": "LB",
+          "pkgDimensions": "54.2 x 7.6 x 4.1 inches",
+          "pkgWeight": "9.88 pounds",
+          "price": 79.99,
+          "primePrice": -1.0,
+          "rating": 4.6,
+          "ratingDelta": 0,
+          "ratingsCv": 4,
+          "ratingsRate": 2.61,
+          "reviewCount": 232,
+          "salesGrowth": 27.01,
+          "sellerId": "A37DAG5ZXPQEID",
+          "sellerName": "Dreamflame",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Size: 36\" 27\"HTrim",
+          "subcategories": [
+            {
+              "code": "17160393011",
+              "label": "Electric Fireplaces",
+              "rank": 149
+            }
+          ],
+          "title": "Electric Fireplace Trim Kit for 36inch Fireplace Electric Inserts, Metal Construction Plates, Black-B09R1X2S59"
+        },
+        {
+          "amzSales": 6995.0,
+          "amzUnitDate": "2026-11-27",
+          "asin": "B0C6GM3G6N",
+          "availableDate": "2023-07-02",
+          "averagePrice": 13.99,
+          "badges": [
+            "AMAZONS_CHOICE"
+          ],
+          "bestSellingVariant": true,
+          "brand": "PAIYULE",
+          "brandUrl": "/stores/paiyule/page/BB51DCDF-9CAD-43E8-B798-DB09C60060CF?lp_asin=B0C6GM3G6N&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+          "bsr": 5747,
+          "bsrCr": 30.55,
+          "bsrCv": 2528,
+          "bsrId": "toys-and-games",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "LS",
+          "fba": 4.64,
+          "fulfillment": "FBA",
+          "highlight": "Game Boy Retro Console, Handheld Emulator Storage, Console Organizer, Android Game Console Bag, Box Only, Black",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71uAY9SlUfL._AC_US200_.jpg",
+          "monthlyRevenue": 11861.4,
+          "monthlySales": 1060,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "165793011:19431275011:19431291011:2234136011",
+          "nodeLabelPath": "Toys & Games:Collectible Toys:Collectible Display & Storage:Carrying Cases",
+          "parent": "B0CJFHL11L",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "6.3 x 5.1 x 2.2 inches",
+          "pkgWeight": "0.26 pounds",
+          "price": 13.99,
+          "primePrice": 11.19,
+          "rating": 4.7,
+          "ratingDelta": 0,
+          "ratingsCv": 14,
+          "ratingsRate": 1.32,
+          "reviewCount": 1407,
+          "sellerId": "A3S4PYDIL0AWTQ",
+          "sellerName": "PAIYULE",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Color: Black | Style: For R36s",
+          "subcategories": [
+            {
+              "code": "2234136011",
+              "label": "Carrying Bags & Cases for Collectibles",
+              "rank": 7
+            }
+          ],
+          "title": "PAIYULE Travel Carrying Case for R36S RG353V RG353VS Handheld Game Console"
+        },
+        {
+          "asin": "B0F389MNBR",
+          "availableDate": "2025-05-08",
+          "averagePrice": 239.99,
+          "bestSellingVariant": false,
+          "brand": "YUGA Hompack",
+          "brandUrl": "/stores/YUGAHompack/page/072FA521-0A64-47C4-91C8-B39A610C16A0?lp_asin=B0F389MNBR&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 1061210,
+          "bsrCr": -103.01,
+          "bsrCv": -538461,
+          "bsrId": "home-garden",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SB",
+          "fulfillment": "FBA",
+          "highlight": "Rustproof Aluminum Mirror Medicine Cabinet, 2 Side Mirrors, 2 Adj. Shelves, Pre-embedded Nuts, Easy Assembly, Reversible",
+          "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51X3DqHocLL._AC_US200_.jpg",
+          "monthlyRevenue": 11279.53,
+          "monthlySales": 47,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "1055398:1063236:1063238:3743901",
+          "nodeLabelPath": "Home & Kitchen:Bath:Bathroom Accessories:Medicine Cabinets",
+          "parent": "B0G431YKHN",
+          "price": 239.99,
+          "primePrice": -1.0,
+          "rating": 4.5,
+          "ratingDelta": 0,
+          "ratingsCv": 1,
+          "ratingsRate": 2.13,
+          "reviewCount": 27,
+          "salesGrowth": -20.75,
+          "sellerId": "A52KG3QLB8CIF",
+          "sellerName": "Jiaruijiasi",
+          "sellerNation": "CN",
+          "sellers": 1,
+          "sku": "Size: 36\"x24\" Standard",
+          "subcategories": [
+            {
+              "code": "3743901",
+              "label": "Medicine Cabinets",
+              "rank": 671
+            }
+          ],
+          "title": "36“x24” Medicine Cabinet Mirror, Adjustable Shelf, Soft-Closed, R/S Mounted"
+        },
+        {
+          "asin": "B0G2DX799X",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41dPWG3PrhL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Patriot Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D4T28P",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41dPWG3PrhL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Patriot Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DZD2ZQ",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/419AcjWctDL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Medium Gray",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DT8TH2",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41Tw53JeakL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Hunter Green",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DQ8JK7",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41sINE+MpwL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Light Beige",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DQ5RK6",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41rFYyexD9L._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Brown",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D27VYP",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41pVH90mWgL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Navy Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DQDTPM",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41rFYyexD9L._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Brown",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D3FGWJ",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/419AcjWctDL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Medium Gray",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2F54GXD",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41b9mG26bGL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Light Gray",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D3KKN2",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/414NgK0HPGL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Black",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DPYJ8D",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/31nbhuKxbyL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: White",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D4T28Y",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41la+74q+1L._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 50 Big Short | Color: Twilight Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DZDFF3",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41sINE+MpwL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Light Beige",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DTH5N5",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/414NgK0HPGL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Black",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2D38N4T",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41la+74q+1L._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Twilight Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DDW1B3",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41pVH90mWgL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Navy Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DYXGTJ",
+          "averagePrice": 149.0,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D42PHX&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41b9mG26bGL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 11026.0,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 149.0,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 64 Big | Color: Light Gray",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0BHCZRLMP",
+          "availableDate": "2022-11-27",
+          "averagePrice": 38.69,
+          "bestSellingVariant": false,
+          "brand": "Mobik",
+          "brandUrl": "/stores/MOBIK/page/DA72E8AD-4285-4D61-9275-7271FC58D1D7?lp_asin=B0BHCZRLMP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 2047,
+          "bsrCr": -25.25,
+          "bsrCv": -428,
+          "bsrId": "pc",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "SS",
+          "fba": 4.75,
+          "fulfillment": "FBA",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71g14C+rV9L._AC_US200_.jpg",
+          "monthlyRevenue": 10446.3,
+          "monthlySales": 270,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "172282:541966:3011391011:720576",
+          "nodeLabelPath": "Electronics:Computers & Accessories:Laptop Accessories:Batteries",
+          "parent": "B0HL5ZD89G",
+          "pkgDimensionType": "LS",
+          "pkgDimensions": "10.6 x 4.9 x 1.1 inches",
+          "pkgWeight": "0.62 pounds",
+          "price": 38.69,
+          "primePrice": -1.0,
+          "rating": 3.8,
+          "ratingDelta": 0,
+          "ratingsCv": 5,
+          "ratingsRate": 1.85,
+          "reviewCount": 432,
+          "salesGrowth": 466.67,
+          "sellerId": "A2HU14HEMAHZFP",
+          "sellerName": "Alfaxigema",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 10.98*4.06*0.24 inch L18C4PF0",
+          "subcategories": [
+            {
+              "code": "720576",
+              "label": "Laptop Batteries",
+              "rank": 80
+            }
+          ],
+          "title": "L18C4PF0 L18M4PF0 Laptop Battery Replacement for Lenovo ThinkBook 13S-IWL 14S-IWL 13S-IML 14S-IML 20RR 20RS 20R9 20RM Series L18D4PF0 5B10S73499 5B10S73500 5B10S73501 5B10W67315 15.36V 45Wh 2964mAh"
+        },
+        {
+          "asin": "B0G2D29F1F",
+          "availableDate": "2026-02-10",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2D29F1F&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/715MuKwg8mL._AC_US200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 44 | Color: Black",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2F2VXQ1",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2F2VXQ1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "imageUrl": "https://m.media-amazon.com/images/I/41b9mG26bGL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 62 Big | Color: Light Gray",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DTF7PQ",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2DTF7PQ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41dPWG3PrhL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 40 | Color: Patriot Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DQCPJT",
+          "availableDate": "2026-02-10",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2DQCPJT&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71upwePxOML._AC_US200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 42 | Color: Brown",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DPSM7Y",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2DPSM7Y&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41dPWG3PrhL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 46 | Color: Patriot Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DQCQYV",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2DQCQYV&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41pVH90mWgL._AC_SR200,200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 38 | Color: Navy Blue",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        },
+        {
+          "asin": "B0G2DZ5NX4",
+          "averagePrice": 126.99,
+          "bestSellingVariant": false,
+          "brand": "FH Menswear",
+          "brandUrl": "/stores/FHMenswear/page/85A79A98-CC6B-4167-9357-EBE640E9249D?lp_asin=B0G2DZ5NX4&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+          "bsr": 479830,
+          "bsrCr": -2.82,
+          "bsrCv": -13167,
+          "bsrId": "fashion",
+          "currency": "USD",
+          "deliveryPrice": -1.0,
+          "dimensionsType": "O",
+          "fulfillment": "FBM",
+          "imageUrl": "https://m.media-amazon.com/images/I/41rFYyexD9L._AC_SR200,200_.jpg",
+          "monthlyRevenue": 9397.26,
+          "monthlySales": 74,
+          "monthlySalesScope": "representative_variant",
+          "nodeIdPath": "7141123011:7147441011:1040658:1045684:1045686",
+          "nodeLabelPath": "Clothing, Shoes & Jewelry:Men:Clothing:Suits & Sport Coats:Suits",
+          "parent": "B0G2D42PHX",
+          "price": 126.99,
+          "primePrice": -1.0,
+          "rating": 5.0,
+          "ratingDelta": 0,
+          "ratingsCv": 0,
+          "ratingsRate": 0.0,
+          "reviewCount": 1,
+          "sellerId": "A23M98PXOEF5IA",
+          "sellerName": "FH | MENSWEAR",
+          "sellerNation": "US",
+          "sellers": 1,
+          "sku": "Size: 48 | Color: Brown",
+          "subcategories": [
+            {
+              "code": "1045686",
+              "label": "Men's Suits",
+              "rank": 721
+            }
+          ],
+          "title": "Men's 2-Button Classic-Fit Suit w/Adjustable Waistband, Multiple Colors, Sizes 36S-64R - New"
+        }
+      ],
+      "products_total": null,
+      "reviews": {
+        "B0FL3VMKLH": {
+          "reviews": [
+            {
+              "author": "Rob Burgan",
+              "content": "Great quality.  The 27\" curved is perfect for opening dual windows on one monitor.  Light, and adjustable.",
+              "date": "2026-10-26",
+              "purchased": true,
+              "reviewId": "USR2MDYGUJ483H8R",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Good monitor.  Exactly as described.",
+              "vine": false
+            },
+            {
+              "author": "MGreen",
+              "content": "I ordered this monitor to use on my deck for watching TV. I ordered a Firestick and plugged it in and downloaded my cable app and had live TV in less than 5 minutes.  The picture is beautiful. I have a Samsung TV and the quality is pretty much the same. The monitor doesn’t have speakers so I just hooked up a Bluetooth speaker and that worked perfectly. I did decide to order a wheeled TV stand to set the monitor on while outside for now until I decide if I want to try to get a mount for my outside wall. Living in a condo I’m not sure I want to mount a bracket. The TV stand is the perfect alternative so I can easily wheel the monitor in and out of the house as well as move it around on the deck to keep it out of the sun. I’m very satisfied with the quality of this monitor.",
+              "date": "2026-09-30",
+              "images": [
+                "https://m.media-amazon.com/images/I/71xT-DxCBuL._SY88.jpg",
+                "https://m.media-amazon.com/images/I/81vjG9me-3L._SY88.jpg",
+                "https://m.media-amazon.com/images/I/813rErPPfoL._SY88.jpg"
+              ],
+              "purchased": false,
+              "reviewId": "USR1R1KZJRLG1OH2",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great picture",
+              "vine": true
+            },
+            {
+              "author": "Héctor Adrián Landaeta jaspe",
+              "content": "Just what I expected an excellent curved screen for an incredible experience",
+              "date": "2026-09-27",
+              "purchased": true,
+              "reviewId": "USR15Z5YP9V14LP0",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "This product met my expectations 100% recommended",
+              "vine": false
+            },
+            {
+              "author": "Omar Y Moya",
+              "content": "No se escucha 😔",
+              "date": "2026-09-21",
+              "images": [
+                "https://m.media-amazon.com/images/I/714brzabGFL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR3SWFQ7063J4TF",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "No se escucha",
+              "vine": false
+            },
+            {
+              "author": "Chirper",
+              "content": "I bought one and used it very lightly with my MacBook Air. Died after 18 months. So mad I wasted my money! Samsung is not what Samsung used to be!",
+              "date": "2026-07-17",
+              "purchased": false,
+              "reviewId": "USRLEV9WF6S3ELU",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Don’t Waste Your Money!!!",
+              "vine": false
+            },
+            {
+              "author": "it2go2",
+              "content": "Yes very good product. I love my monitor",
+              "date": "2026-07-16",
+              "purchased": true,
+              "reviewId": "USR3K1AOCMFNSE32",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Samsung Curved 27” Mon",
+              "vine": false
+            },
+            {
+              "author": "Javier Pérez",
+              "content": "Muy buen monitor",
+              "date": "2026-07-06",
+              "purchased": true,
+              "reviewId": "USR2M5UOQUW67UA4",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Muy bueno",
+              "vine": false
+            },
+            {
+              "author": "Alana",
+              "content": "This is my second monitor of its kind. I really like it. I use it exclusively for gaming. I wish the colours were sharper.",
+              "date": "2026-07-05",
+              "purchased": true,
+              "reviewId": "USR33KVRZZWUEKAB",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 4,
+              "title": "Good monitor, colours could be sharper",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "As advertised, works well.",
+              "date": "2026-07-03",
+              "purchased": true,
+              "reviewId": "USR38YG1VCBNJTAX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Added monitor",
+              "vine": false
+            },
+            {
+              "author": "S Squires",
+              "content": "The monitor is honestly perfect for my desk. I mostly play Roblox and overwatch and it displays everything perfectly!! Btw I’ve had it for a month",
+              "date": "2026-06-30",
+              "images": [
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71CJBGxIgrL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR1SBIBX3PMC82J",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Super awesome",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "I never write reviews, but I was very disappointed on this one. The monitor works fine for me.  The issue I have is the monitor doesn't adjust or go in all the way in stand. It appears to be the wrong stand.  If I need to move it, I have to be very careful and move it in two parts.",
+              "date": "2026-06-29",
+              "purchased": false,
+              "reviewId": "USR2UBDDGWBKJWSI",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Monitor doesn't fit the stand",
+              "vine": false
+            },
+            {
+              "author": "Jordan Taylor",
+              "content": "Love these monitors. I have 5 of them. 1 thing to note is that you cannot fully remove the leg piece for mounting, but they are still mountable. See attached pictures.",
+              "date": "2026-06-27",
+              "images": [
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gb-y2xSqL._SY88.jpg",
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71a+-M4ychL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR1POS8UYTK06HO",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great monitors for great price.",
+              "vine": false
+            },
+            {
+              "author": "James Daniel Austin",
+              "content": "This is a great monitor. I have one in my office hooked up to my laptop and one in our room with a Roku stick. Great for what I need and price was perfect.",
+              "date": "2026-06-23",
+              "purchased": true,
+              "reviewId": "USRIS0RE51VUAOY",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great monitor",
+              "vine": false
+            },
+            {
+              "author": "T",
+              "content": "Love them and fit perfectly into my space. T",
+              "date": "2026-06-22",
+              "purchased": true,
+              "reviewId": "USR299NSCVFNAZ9D",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "t",
+              "vine": false
+            },
+            {
+              "author": "Gustavo Rodriguez",
+              "content": "Great quality and amazing price",
+              "date": "2026-06-20",
+              "purchased": true,
+              "reviewId": "USR2VOV2KI0KWCV7",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great price and quality",
+              "vine": false
+            },
+            {
+              "author": "Anna Walker",
+              "content": "Easy to set up. Easy on the eyes. Love it!",
+              "date": "2026-06-17",
+              "purchased": true,
+              "reviewId": "USR1R6499QR5JIJP",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Very good",
+              "vine": false
+            },
+            {
+              "author": "Gerardo Álvarez Villatoro",
+              "content": "Great product!",
+              "date": "2026-06-11",
+              "purchased": true,
+              "reviewId": "USR2809PP6B32BUC",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Product is 10 of 10",
+              "vine": false
+            },
+            {
+              "author": "chryssmt",
+              "content": "This monitor has a beautiful picture and allows my fiancé to view her screen without having to wear her glasses very nice addition to her office",
+              "date": "2026-06-11",
+              "purchased": true,
+              "reviewId": "USR33FHAZKQMVE4T",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Nice addition to the office",
+              "vine": false
+            },
+            {
+              "author": "Nate",
+              "content": "Managing large photography projects and high-bitrate video files requires a lot of screen real estate and reliable hardware. This 27-inch curved Samsung monitor has become a permanent fixture in my editing bay, handling everything from local event photo galleries to intensive video timelines.The 1800R curve on this 27-inch panel creates a surprisingly comfortable workspace. When spanning a long video timeline or organizing a massive batch of RAW photos, the curvature keeps the edges of the screen at a more natural viewing distance. It significantly cuts down on neck and eye fatigue during those long post-production sessions.One of the most noticeable upgrades on this model is the 100Hz refresh rate. While standard 60Hz monitors are fine for basic desktop tasks, the 100Hz jump makes a tangible difference when scrubbing through heavy 4K footage from my FX3 or quickly panning across high-resolution images. The interface feels snappy, fluid, and much more responsive. There is zero stutter or ghosting when dragging media windows around, which makes the entire editing process feel incredibly smooth and precise.The 1080p FHD resolution provides a crisp, clear picture for my software toolbars and preview monitors. Out of the box, the color accuracy is solid, with deep contrast that helps shadows look rich and true to life. The built-in Eye Saver Mode is another essential feature. When I am up late finalizing a client's project, toggling that mode on drastically reduces harsh blue light and prevents headaches.The build quality is excellent, featuring a sleek, minimalist bezel that looks highly professional on the desk. The stand is perfectly stable without taking up too much desk space, and setup was effortless via the HDMI connection. For the price point, this monitor delivers incredible value for media creators needing a fast, reliable, and comfortable daily display.",
+              "date": "2026-06-07",
+              "purchased": false,
+              "reviewId": "USR1Q6UJBHHQEWW6",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "A highly capable curved monitor for heavy photo and video editing workflows",
+              "vine": true
+            },
+            {
+              "author": "Justin A. Osborn",
+              "content": "Great monitor, great price. I liked the first one so much I bought a second for my second workspace.",
+              "date": "2026-06-07",
+              "purchased": true,
+              "reviewId": "USR2Q6CRKY04O8PX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Visual value",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "I bought this screen to mount on my sim racing rig, however the fixed part of the stand makes it impossible to mount it using the vesa mount. To remove the stand you need to remove the rear cover, which immediately invalidates the warranty, and unscrew the mount. If you are planning on mounting to a rig or fixture don’t buy this monitor.",
+              "date": "2026-06-04",
+              "helpful": 2,
+              "purchased": true,
+              "reviewId": "USR3G5WSEELTGXGD",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Difficult",
+              "vine": false
+            },
+            {
+              "author": "Leidy Barbara Lopez Bastida",
+              "content": "Muy bueno",
+              "date": "2026-05-26",
+              "purchased": true,
+              "reviewId": "USR1ZTPGAR955PEH",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Bueno",
+              "vine": false
+            },
+            {
+              "author": "Letarier McCray",
+              "content": "I love everything about it!!",
+              "date": "2026-05-22",
+              "purchased": true,
+              "reviewId": "USR1CL10H9RG4RYL",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "A must buy!!",
+              "vine": false
+            },
+            {
+              "author": "Raymond",
+              "content": "Very nice ! Thank you",
+              "date": "2026-05-21",
+              "purchased": true,
+              "reviewId": "USR3PEDCK9H0C7MG",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "NOT BAD!",
+              "vine": false
+            },
+            {
+              "author": "kim",
+              "content": "Great value for size and being curved. Perfect for my work from home days.",
+              "date": "2026-05-20",
+              "purchased": true,
+              "reviewId": "USR1T1PZQV77JGLX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great value",
+              "vine": false
+            },
+            {
+              "author": "Coach",
+              "content": "I love it enough. I just wished it would let me connect an extra monitor.",
+              "date": "2026-05-19",
+              "purchased": true,
+              "reviewId": "USRUXL06Z8VS490",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great",
+              "vine": false
+            },
+            {
+              "author": "Earnest S. Armistead III",
+              "content": "Lacks sharpness in color but I am satisfied",
+              "date": "2026-05-17",
+              "purchased": true,
+              "reviewId": "USR1VINWS6LEWE69",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 4,
+              "title": "Sharpness",
+              "vine": false
+            },
+            {
+              "author": "Jammy",
+              "content": "Exactly what I wanted. I had purchased one unit at a local store and when I went for a second one it was out of stock, so I ordered this one on Amazon and I couldn't be happier. Same quality as the previous and mounted perfectly.",
+              "date": "2026-05-15",
+              "helpful": 1,
+              "images": [
+                "https://m.media-amazon.com/images/I/81tISa0MZyL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USRY3AXW650JXL1",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great workstation monitor",
+              "vine": false
+            },
+            {
+              "author": "Steven J. Traylor",
+              "content": "Wow!!! It arrived exactly when they said it would, and the curved screen monitor has made my wife happier than a diamond ever did. It was an early mothers day gift. I am glad they shipped on time. Amazon has made all the other places look like Amateurs.",
+              "date": "2026-05-09",
+              "helpful": 1,
+              "purchased": true,
+              "reviewId": "USR1TAPJ9SYIM8QF",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Happiness came in a box with a smile and left one!!",
+              "vine": false
+            },
+            {
+              "author": "Nicolas Kennedy",
+              "content": "I see the price shot back up to around $150. When I purchased 2 of them they were down to about $110. For the price I got them at I am very happy with the monitors.",
+              "date": "2026-05-06",
+              "purchased": true,
+              "reviewId": "USR2GLYW70O9CD5E",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great deal",
+              "vine": false
+            }
+          ],
+          "collection_status": "STALE",
+          "coverage": "2026-05-06 ~ 2026-10-26",
+          "total_stored": 46
+        },
+        "B0DB9Q5G3R": {
+          "reviews": [
+            {
+              "author": "Rob Burgan",
+              "content": "Great quality.  The 27\" curved is perfect for opening dual windows on one monitor.  Light, and adjustable.",
+              "date": "2026-10-26",
+              "purchased": true,
+              "reviewId": "USR2MDYGUJ483H8R",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Good monitor.  Exactly as described.",
+              "vine": false
+            },
+            {
+              "author": "MGreen",
+              "content": "I ordered this monitor to use on my deck for watching TV. I ordered a Firestick and plugged it in and downloaded my cable app and had live TV in less than 5 minutes.  The picture is beautiful. I have a Samsung TV and the quality is pretty much the same. The monitor doesn’t have speakers so I just hooked up a Bluetooth speaker and that worked perfectly. I did decide to order a wheeled TV stand to set the monitor on while outside for now until I decide if I want to try to get a mount for my outside wall. Living in a condo I’m not sure I want to mount a bracket. The TV stand is the perfect alternative so I can easily wheel the monitor in and out of the house as well as move it around on the deck to keep it out of the sun. I’m very satisfied with the quality of this monitor.",
+              "date": "2026-09-30",
+              "images": [
+                "https://m.media-amazon.com/images/I/71xT-DxCBuL._SY88.jpg",
+                "https://m.media-amazon.com/images/I/81vjG9me-3L._SY88.jpg",
+                "https://m.media-amazon.com/images/I/813rErPPfoL._SY88.jpg"
+              ],
+              "purchased": false,
+              "reviewId": "USR1R1KZJRLG1OH2",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great picture",
+              "vine": true
+            },
+            {
+              "author": "Héctor Adrián Landaeta jaspe",
+              "content": "Just what I expected an excellent curved screen for an incredible experience",
+              "date": "2026-09-27",
+              "purchased": true,
+              "reviewId": "USR15Z5YP9V14LP0",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "This product met my expectations 100% recommended",
+              "vine": false
+            },
+            {
+              "author": "Omar Y Moya",
+              "content": "No se escucha 😔",
+              "date": "2026-09-21",
+              "images": [
+                "https://m.media-amazon.com/images/I/714brzabGFL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR3SWFQ7063J4TF",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "No se escucha",
+              "vine": false
+            },
+            {
+              "author": "Chirper",
+              "content": "I bought one and used it very lightly with my MacBook Air. Died after 18 months. So mad I wasted my money! Samsung is not what Samsung used to be!",
+              "date": "2026-07-17",
+              "purchased": false,
+              "reviewId": "USRLEV9WF6S3ELU",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Don’t Waste Your Money!!!",
+              "vine": false
+            },
+            {
+              "author": "it2go2",
+              "content": "Yes very good product. I love my monitor",
+              "date": "2026-07-16",
+              "purchased": true,
+              "reviewId": "USR3K1AOCMFNSE32",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Samsung Curved 27” Mon",
+              "vine": false
+            },
+            {
+              "author": "Javier Pérez",
+              "content": "Muy buen monitor",
+              "date": "2026-07-06",
+              "purchased": true,
+              "reviewId": "USR2M5UOQUW67UA4",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Muy bueno",
+              "vine": false
+            },
+            {
+              "author": "Alana",
+              "content": "This is my second monitor of its kind. I really like it. I use it exclusively for gaming. I wish the colours were sharper.",
+              "date": "2026-07-05",
+              "purchased": true,
+              "reviewId": "USR33KVRZZWUEKAB",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 4,
+              "title": "Good monitor, colours could be sharper",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "As advertised, works well.",
+              "date": "2026-07-03",
+              "purchased": true,
+              "reviewId": "USR38YG1VCBNJTAX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Added monitor",
+              "vine": false
+            },
+            {
+              "author": "S Squires",
+              "content": "The monitor is honestly perfect for my desk. I mostly play Roblox and overwatch and it displays everything perfectly!! Btw I’ve had it for a month",
+              "date": "2026-06-30",
+              "images": [
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71CJBGxIgrL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR1SBIBX3PMC82J",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Super awesome",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "I never write reviews, but I was very disappointed on this one. The monitor works fine for me.  The issue I have is the monitor doesn't adjust or go in all the way in stand. It appears to be the wrong stand.  If I need to move it, I have to be very careful and move it in two parts.",
+              "date": "2026-06-29",
+              "purchased": false,
+              "reviewId": "USR2UBDDGWBKJWSI",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Monitor doesn't fit the stand",
+              "vine": false
+            },
+            {
+              "author": "Jordan Taylor",
+              "content": "Love these monitors. I have 5 of them. 1 thing to note is that you cannot fully remove the leg piece for mounting, but they are still mountable. See attached pictures.",
+              "date": "2026-06-27",
+              "images": [
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71gb-y2xSqL._SY88.jpg",
+                "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71a+-M4ychL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USR1POS8UYTK06HO",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great monitors for great price.",
+              "vine": false
+            },
+            {
+              "author": "James Daniel Austin",
+              "content": "This is a great monitor. I have one in my office hooked up to my laptop and one in our room with a Roku stick. Great for what I need and price was perfect.",
+              "date": "2026-06-23",
+              "purchased": true,
+              "reviewId": "USRIS0RE51VUAOY",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great monitor",
+              "vine": false
+            },
+            {
+              "author": "T",
+              "content": "Love them and fit perfectly into my space. T",
+              "date": "2026-06-22",
+              "purchased": true,
+              "reviewId": "USR299NSCVFNAZ9D",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "t",
+              "vine": false
+            },
+            {
+              "author": "Gustavo Rodriguez",
+              "content": "Great quality and amazing price",
+              "date": "2026-06-20",
+              "purchased": true,
+              "reviewId": "USR2VOV2KI0KWCV7",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great price and quality",
+              "vine": false
+            },
+            {
+              "author": "Anna Walker",
+              "content": "Easy to set up. Easy on the eyes. Love it!",
+              "date": "2026-06-17",
+              "purchased": true,
+              "reviewId": "USR1R6499QR5JIJP",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Very good",
+              "vine": false
+            },
+            {
+              "author": "Gerardo Álvarez Villatoro",
+              "content": "Great product!",
+              "date": "2026-06-11",
+              "purchased": true,
+              "reviewId": "USR2809PP6B32BUC",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Product is 10 of 10",
+              "vine": false
+            },
+            {
+              "author": "chryssmt",
+              "content": "This monitor has a beautiful picture and allows my fiancé to view her screen without having to wear her glasses very nice addition to her office",
+              "date": "2026-06-11",
+              "purchased": true,
+              "reviewId": "USR33FHAZKQMVE4T",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Nice addition to the office",
+              "vine": false
+            },
+            {
+              "author": "Nate",
+              "content": "Managing large photography projects and high-bitrate video files requires a lot of screen real estate and reliable hardware. This 27-inch curved Samsung monitor has become a permanent fixture in my editing bay, handling everything from local event photo galleries to intensive video timelines.The 1800R curve on this 27-inch panel creates a surprisingly comfortable workspace. When spanning a long video timeline or organizing a massive batch of RAW photos, the curvature keeps the edges of the screen at a more natural viewing distance. It significantly cuts down on neck and eye fatigue during those long post-production sessions.One of the most noticeable upgrades on this model is the 100Hz refresh rate. While standard 60Hz monitors are fine for basic desktop tasks, the 100Hz jump makes a tangible difference when scrubbing through heavy 4K footage from my FX3 or quickly panning across high-resolution images. The interface feels snappy, fluid, and much more responsive. There is zero stutter or ghosting when dragging media windows around, which makes the entire editing process feel incredibly smooth and precise.The 1080p FHD resolution provides a crisp, clear picture for my software toolbars and preview monitors. Out of the box, the color accuracy is solid, with deep contrast that helps shadows look rich and true to life. The built-in Eye Saver Mode is another essential feature. When I am up late finalizing a client's project, toggling that mode on drastically reduces harsh blue light and prevents headaches.The build quality is excellent, featuring a sleek, minimalist bezel that looks highly professional on the desk. The stand is perfectly stable without taking up too much desk space, and setup was effortless via the HDMI connection. For the price point, this monitor delivers incredible value for media creators needing a fast, reliable, and comfortable daily display.",
+              "date": "2026-06-07",
+              "purchased": false,
+              "reviewId": "USR1Q6UJBHHQEWW6",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "A highly capable curved monitor for heavy photo and video editing workflows",
+              "vine": true
+            },
+            {
+              "author": "Justin A. Osborn",
+              "content": "Great monitor, great price. I liked the first one so much I bought a second for my second workspace.",
+              "date": "2026-06-07",
+              "purchased": true,
+              "reviewId": "USR2Q6CRKY04O8PX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Visual value",
+              "vine": false
+            },
+            {
+              "author": "Amazon Customer",
+              "content": "I bought this screen to mount on my sim racing rig, however the fixed part of the stand makes it impossible to mount it using the vesa mount. To remove the stand you need to remove the rear cover, which immediately invalidates the warranty, and unscrew the mount. If you are planning on mounting to a rig or fixture don’t buy this monitor.",
+              "date": "2026-06-04",
+              "helpful": 2,
+              "purchased": true,
+              "reviewId": "USR3G5WSEELTGXGD",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 1,
+              "title": "Difficult",
+              "vine": false
+            },
+            {
+              "author": "Leidy Barbara Lopez Bastida",
+              "content": "Muy bueno",
+              "date": "2026-05-26",
+              "purchased": true,
+              "reviewId": "USR1ZTPGAR955PEH",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Bueno",
+              "vine": false
+            },
+            {
+              "author": "Letarier McCray",
+              "content": "I love everything about it!!",
+              "date": "2026-05-22",
+              "purchased": true,
+              "reviewId": "USR1CL10H9RG4RYL",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "A must buy!!",
+              "vine": false
+            },
+            {
+              "author": "Raymond",
+              "content": "Very nice ! Thank you",
+              "date": "2026-05-21",
+              "purchased": true,
+              "reviewId": "USR3PEDCK9H0C7MG",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "NOT BAD!",
+              "vine": false
+            },
+            {
+              "author": "kim",
+              "content": "Great value for size and being curved. Perfect for my work from home days.",
+              "date": "2026-05-20",
+              "purchased": true,
+              "reviewId": "USR1T1PZQV77JGLX",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great value",
+              "vine": false
+            },
+            {
+              "author": "Coach",
+              "content": "I love it enough. I just wished it would let me connect an extra monitor.",
+              "date": "2026-05-19",
+              "purchased": true,
+              "reviewId": "USRUXL06Z8VS490",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great",
+              "vine": false
+            },
+            {
+              "author": "Earnest S. Armistead III",
+              "content": "Lacks sharpness in color but I am satisfied",
+              "date": "2026-05-17",
+              "purchased": true,
+              "reviewId": "USR1VINWS6LEWE69",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 4,
+              "title": "Sharpness",
+              "vine": false
+            },
+            {
+              "author": "Jammy",
+              "content": "Exactly what I wanted. I had purchased one unit at a local store and when I went for a second one it was out of stock, so I ordered this one on Amazon and I couldn't be happier. Same quality as the previous and mounted perfectly.",
+              "date": "2026-05-15",
+              "helpful": 1,
+              "images": [
+                "https://m.media-amazon.com/images/I/81tISa0MZyL._SY88.jpg"
+              ],
+              "purchased": true,
+              "reviewId": "USRY3AXW650JXL1",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great workstation monitor",
+              "vine": false
+            },
+            {
+              "author": "Steven J. Traylor",
+              "content": "Wow!!! It arrived exactly when they said it would, and the curved screen monitor has made my wife happier than a diamond ever did. It was an early mothers day gift. I am glad they shipped on time. Amazon has made all the other places look like Amateurs.",
+              "date": "2026-05-09",
+              "helpful": 1,
+              "purchased": true,
+              "reviewId": "USR1TAPJ9SYIM8QF",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Happiness came in a box with a smile and left one!!",
+              "vine": false
+            },
+            {
+              "author": "Nicolas Kennedy",
+              "content": "I see the price shot back up to around $150. When I purchased 2 of them they were down to about $110. For the price I got them at I am very happy with the monitors.",
+              "date": "2026-05-06",
+              "purchased": true,
+              "reviewId": "USR2GLYW70O9CD5E",
+              "skus": [
+                "Size: 27 inches (LS27D36CGANXZA)"
+              ],
+              "star": 5,
+              "title": "Great deal",
+              "vine": false
+            }
+          ],
+          "collection_status": "STALE",
+          "coverage": "2026-05-06 ~ 2026-10-26",
+          "total_stored": 46
+        }
+      }
+    }
+  },
+  "keyword_analysis": {
+    "success": true,
+    "markdown": "## 🧭 四维度看词：r36s（US）\n\n| 维度 | 结论 |\n|:-----|:-----|\n| **流量等级** | **A 级**（月搜 31,126；同比 -26.6%，近三月 -19.7%，2023-11 起量） |\n| **蓝海度** | 蓝海（100 个 ASIN < 500） |\n| **ABA 前三垄断度** | 低垄断（Top3 点击占比 35.8%） |\n| **相关性（Agent 判）** | 见下方标题样本，由 Agent 判断商品与词的语义一致性 |\n\n> 购买率参考：1.04%\n\n### 相关性判断素材（Top 标题样本）\n1. Samsung 27&quot; Essential S3 (S36GD) Curved Monit\n2. Samsung 27&quot; Essential S3 (S36GD) Series FHD 1\n3. Samsung 24&quot; Essential S3 (S36GD) Series FHD 1\n4. Samsung 27&quot; Essential S3 (S36GD) Series FHD 1\n5. ATOTO S8 8-Core 7inch Android Double Din Car Stere\n6. R36S-Handheld Game Console with Portble Case Yello\n7. R36S Handheld Game Console with Portable Case Pure\n8. R36S Handheld Game Console with Portable Case Blac\n9. R36S-Handheld Game Console with Portable Case Whit\n10. R36S Handheld Game Console with Portable Case Purp\n\n> **Agent 动作**：逐条判断标题与核心词语义是否一致，统计一致占比并给出相关性结论。\n\n---\n💰 卖家精灵额度：本次共扣 2 次，剩余 3878 次",
+    "data": {
+      "keyword": "r36s",
+      "marketplace": "US",
+      "dimensions": {
+        "traffic_level": "A",
+        "latest_search_volume": 31126,
+        "yearly_growth": -0.2662,
+        "three_month_growth": -0.1968,
+        "purchase_rate": 0.0104,
+        "asin_count": 100,
+        "asin_count_note": "首屏样本",
+        "aba_top3_click_share": 0.3579
+      },
+      "relevance_samples": [
+        "Samsung 27&quot; Essential S3 (S36GD) Curved Monit",
+        "Samsung 27&quot; Essential S3 (S36GD) Series FHD 1",
+        "Samsung 24&quot; Essential S3 (S36GD) Series FHD 1",
+        "Samsung 27&quot; Essential S3 (S36GD) Series FHD 1",
+        "ATOTO S8 8-Core 7inch Android Double Din Car Stere",
+        "R36S-Handheld Game Console with Portble Case Yello",
+        "R36S Handheld Game Console with Portable Case Pure",
+        "R36S Handheld Game Console with Portable Case Blac",
+        "R36S-Handheld Game Console with Portable Case Whit",
+        "R36S Handheld Game Console with Portable Case Purp"
+      ]
+    }
+  },
+  "sourcing": {
+    "success": true,
+    "markdown": "## 🔍 1688 找货找厂：R36S掌机\n\n### 1688 商品检索结果（文字搜）\n\n| # | 商品 | 价格 | 供应商 | 链接 |\n|:-:|:-----|-----:|:------|:----:|\n| 1 | 跨境现货新款R36S掌上游戏机经典掌机怀旧复古街机厂家货源批发 | 105.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1008201869288.html?&object_id=1008201869288) |\n| 2 | 跨境热销r36s掌上游戏机开源系统双摇杆高清屏复古怀旧游戏掌机 | 105.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1084973906925.html?&object_id=1084973906925) |\n| 3 | 跨境R36S主板V30原装正版R36S开源掌机双芯片内置WIFI联机对战 | 155.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1029395937034.html?&object_id=1029395937034) |\n| 4 | 跨境现货R36S/V20主板PSP掌机我的世界星露谷物语掌上游戏机战神 | 125.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1066899827186.html?&object_id=1066899827186) |\n| 5 | 跨境R36S开源掌机PSP游戏机 arkos 系统 1GB 运存移植游戏 | 105.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1049870551329.html?&object_id=1049870551329) |\n| 6 | 跨境原厂正版R36S开源掌机V30主板双芯片1G运存PSP我的世界星露谷 | 139.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1027670134604.html?&object_id=1027670134604) |\n| 7 | 跨境新款R36S/V20主板PSP掌机我的世界星露谷物语掌上游戏机战神 | 125.0 | 深圳市酷孩电子有限公司 | [详情](https://detail.1688.com/offer/1031334072479.html?&object_id=1031334072479) |\n| 8 | 跨境r36s掌机游戏机arkos童年便携PSP掌上游戏机FC经典家用游戏 | 110.0 | 顺恒潮玩(深圳)科技有限公司 | [详情](https://detail.1688.com/offer/1049442578960.html?&object_id=1049442578960) |\n| 9 | R36S掌上游戏机复古开源双摇杆无线手柄可连电视电竞掌机 | 129.0 | 深圳游酷堂电子有限公司 | [详情](https://detail.1688.com/offer/1043168437497.html?&object_id=1043168437497) |\n| 10 | R36S安卓开源掌机64G高清大屏复古经典WiFi款联机掌上游戏机批发 | 101.5 | 惠州市黎博商贸有限公司 | [详情](https://detail.1688.com/offer/1030488368753.html?&object_id=1030488368753) |\n\n### 🏭 候选工厂汇总（供 Agent 进一步组装采购方案）\n\n| # | 工厂 | 地区 | 等级 | 合作方式 | 月订单 | 命中商品 | 链接 |\n|:-:|:-----|:-----|:-----|:------|-----:|:-----|:----:|\n| 1 | 深圳市智乐星科技有限公司 | 广东深圳 | 无牌工厂 | OEM、ODM、OBM、CMT、其他 | 13 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-22191853816026245f) |\n| 2 | 深圳悦动者科技有限公司 | 广东深圳 | 无牌工厂 | OEM、ODM、其他、OBM | 16 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-22200943010227a69d) |\n| 3 | 东莞市佳沃电子有限公司 | 广东东莞 | 无牌工厂 | OEM、ODM、OBM、CMT、其他 | 153 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-221851345763411303) |\n| 4 | 深圳市德利佳实业有限公司 | 广东深圳 | 无牌工厂 | OEM | 10 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-22012221894469ed7c) |\n| 5 | 深圳市硕麦科技有限公司 |  | 无牌工厂 | OEM、ODM | 30 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-2223099469096872ec) |\n| 6 | 东莞市皓晨电子有限公司 | 广东东莞 | 无牌工厂 | OEM | 50 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-22209009024808c648) |\n| 7 | 东莞市泛亚星辰电子有限公司 | 广东东莞 | 无牌工厂 | OEM、CMT、ODM、OBM | 686 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-2208840115902a5977) |\n| 8 | 深圳市帧芯科技有限公司 | 广东深圳 | 无牌工厂 | OEM、ODM、OBM、CMT、其他 | 10 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-222165620254025f77) |\n| 9 | 东莞市常平胜源电子厂（个体工商户） | 广东东莞 | 无牌工厂 | OEM | 11 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-1883056502) |\n| 10 | 深圳市湖江科技有限公司 | 广东深圳 | 无牌工厂 | OEM、ODM、OBM、其他 | 98 | 0 款 | [主页](https://sale.1688.com/factory/card.html?memberId=b2b-2216970561250e034c) |\n\n### ❓ 待询价确认清单（1688 页面查不到的信息，一律需询问，禁止编造）\n- CPC/CE 等认证\n- 检测报告\n- 定制起订量\n- 交期\n- 打样费",
+    "data": {
+      "keyword": "R36S掌机",
+      "products": [
+        {
+          "product_id": "1008201869288",
+          "title": "跨境现货新款R36S掌上游戏机经典掌机怀旧复古街机厂家货源批发",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01jfvipq1uo4P2sM1p7_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1008201869288.html?&object_id=1008201869288",
+          "similarity_score": 0.99921875,
+          "price": 105.0,
+          "sku_id": 6119587588380,
+          "sku_title": "透紫色 64G-2 万+游戏",
+          "yx_index": 4.66,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 1000,
+          "stock_amount": 38442,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1084973906925",
+          "title": "跨境热销r36s掌上游戏机开源系统双摇杆高清屏复古怀旧游戏掌机",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01J2s0OJ1uo4O4GIl4s_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1084973906925.html?&object_id=1084973906925",
+          "similarity_score": 0.9924693750000001,
+          "price": 105.0,
+          "sku_id": 6304632175252,
+          "sku_title": "透黑色-64G",
+          "yx_index": 4.58,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 300,
+          "stock_amount": 364902,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1029395937034",
+          "title": "跨境R36S主板V30原装正版R36S开源掌机双芯片内置WIFI联机对战",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01IsvDYS7wlzK2AwqG_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1029395937034.html?&object_id=1029395937034",
+          "similarity_score": 0.9849387500000001,
+          "price": 155.0,
+          "sku_id": 6322742767505,
+          "sku_title": "透黑色V30主板双芯片内置WI-FI 64G",
+          "yx_index": 4.79,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 400,
+          "stock_amount": 239982,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1066899827186",
+          "title": "跨境现货R36S/V20主板PSP掌机我的世界星露谷物语掌上游戏机战神",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01p2de5n1uo4OYUT3F6_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1066899827186.html?&object_id=1066899827186",
+          "similarity_score": 0.975845625,
+          "price": 125.0,
+          "sku_id": 6124485285901,
+          "sku_title": "透黑色 升级款-64G",
+          "yx_index": 4.43,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 60,
+          "stock_amount": 11998,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1049870551329",
+          "title": "跨境R36S开源掌机PSP游戏机 arkos 系统 1GB 运存移植游戏RK3326",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN017O9SDG1uo4P7o8M9C_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1049870551329.html?&object_id=1049870551329",
+          "similarity_score": 0.963108125,
+          "price": 105.0,
+          "sku_id": 6286017606934,
+          "sku_title": "海奇版带 HD【64G】透黑色",
+          "yx_index": 4.44,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 1000,
+          "stock_amount": 258854,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1027670134604",
+          "title": "跨境原厂正版R36S开源掌机V30主板双芯片1G运存PSP我的世界星露谷",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01duVqSp1uo4P7owVLx_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1027670134604.html?&object_id=1027670134604",
+          "similarity_score": 0.9551868750000001,
+          "price": 139.0,
+          "sku_id": 6236355619754,
+          "sku_title": "透黑色/V30主板/双芯片足1G运存/PSP/星露谷/我的世界 无卡无内存/内置WI-FI",
+          "yx_index": 4.33,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 200,
+          "stock_amount": 11947,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "无线"
+            }
+          ]
+        },
+        {
+          "product_id": "1031334072479",
+          "title": "跨境新款R36S/V20主板PSP掌机我的世界星露谷物语掌上游戏机战神",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01p2de5n1uo4OYUT3F6_!!2221417546083-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1031334072479.html?&object_id=1031334072479",
+          "similarity_score": 0.9414062500000001,
+          "price": 125.0,
+          "sku_id": 6123814708827,
+          "sku_title": "透黑色64G",
+          "yx_index": 4.61,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "深圳市酷孩电子有限公司",
+          "sold_count": 400,
+          "stock_amount": 4000,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "单人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1049442578960",
+          "title": "跨境r36s掌机游戏机arkos童年便携PSP掌上游戏机FC经典家用游戏机",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN011YGjkR1WX4w3TbKxK_!!2222448832797-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1049442578960.html?&object_id=1049442578960",
+          "similarity_score": 0.9349387500000002,
+          "price": 110.0,
+          "sku_id": 6245325259096,
+          "sku_title": "紫色 64G套装【支持20000游戏】",
+          "yx_index": 3.4,
+          "quantity_begin": 1,
+          "unit": "",
+          "supplier": "顺恒潮玩(深圳)科技有限公司",
+          "sold_count": 200,
+          "stock_amount": 2165,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "明天达"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "双人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "非智能"
+            }
+          ]
+        },
+        {
+          "product_id": "1043168437497",
+          "title": "R36S掌上游戏机复古开源双摇杆无线手柄可连电视电竞掌机",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01TmNZd42988MHcqoqb_!!2216838618022-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1043168437497.html?&object_id=1043168437497",
+          "similarity_score": 0.9281893750000001,
+          "price": 129.0,
+          "sku_id": 6229371979434,
+          "sku_title": "透绿色【128G】",
+          "yx_index": 4.43,
+          "quantity_begin": 5,
+          "unit": "",
+          "supplier": "深圳游酷堂电子有限公司",
+          "sold_count": 300,
+          "stock_amount": 5420,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [
+            "下单返拿样费"
+          ],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "后天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "双人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        },
+        {
+          "product_id": "1030488368753",
+          "title": "R36S安卓开源掌机64G高清大屏复古经典WiFi款联机掌上游戏机批发",
+          "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01JGG2Zc1bGenifyrBj_!!2222110263438-0-cib.jpg",
+          "detail_url": "https://detail.1688.com/offer/1030488368753.html?&object_id=1030488368753",
+          "similarity_score": 0.921029375,
+          "price": 101.5,
+          "sku_id": 6304812002658,
+          "sku_title": "白色 64G",
+          "yx_index": 4.12,
+          "quantity_begin": 2,
+          "unit": "",
+          "supplier": "惠州市黎博商贸有限公司",
+          "sold_count": 30,
+          "stock_amount": 3467,
+          "user_id": "",
+          "member_id": "",
+          "category_id": null,
+          "promotion_tags": [],
+          "service_infos": [
+            {
+              "color": "#22AC60",
+              "type": "预计达",
+              "value": "后天达"
+            },
+            {
+              "type": "赊账服务",
+              "value": "先采后付"
+            }
+          ],
+          "selling_points": [
+            {
+              "type": "industryCPV",
+              "value": "多人"
+            },
+            {
+              "type": "industryCPV",
+              "value": "全新"
+            },
+            {
+              "type": "industryCPV",
+              "value": "简装版"
+            }
+          ]
+        }
+      ],
+      "image_products": [],
+      "factories": [
+        {
+          "companyName": "深圳市智乐星科技有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-22191853816026245f",
+          "cooperationMode": [
+            "OEM",
+            "ODM",
+            "OBM",
+            "CMT",
+            "其他"
+          ],
+          "services": [
+            "清加工",
+            "包工包料",
+            "来样加工",
+            "来图加工"
+          ],
+          "location": "广东深圳",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录2年",
+            "响应及时"
+          ],
+          "satisfiedRate": "0",
+          "monthlyOrders": 13,
+          "supportProofing": true,
+          "score": "0.8213585615158081"
+        },
+        {
+          "companyName": "深圳悦动者科技有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-22200943010227a69d",
+          "cooperationMode": [
+            "OEM",
+            "ODM",
+            "其他",
+            "OBM"
+          ],
+          "services": [
+            "清加工",
+            "包工包料",
+            "来样加工",
+            "来图加工"
+          ],
+          "location": "广东深圳",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "新入驻工厂",
+            "响应及时"
+          ],
+          "satisfiedRate": "高好评率",
+          "monthlyOrders": 16,
+          "supportProofing": true,
+          "score": "52.61825180053711"
+        },
+        {
+          "companyName": "东莞市佳沃电子有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-221851345763411303",
+          "cooperationMode": [
+            "OEM",
+            "ODM",
+            "OBM",
+            "CMT",
+            "其他"
+          ],
+          "services": [
+            "来图加工",
+            "来样加工"
+          ],
+          "location": "广东东莞",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录2年",
+            "响应及时"
+          ],
+          "satisfiedRate": "高好评率",
+          "monthlyOrders": 153,
+          "supportProofing": true,
+          "score": "52.58304977416992"
+        },
+        {
+          "companyName": "深圳市德利佳实业有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-22012221894469ed7c",
+          "cooperationMode": [
+            "OEM"
+          ],
+          "services": [
+            "清加工"
+          ],
+          "location": "广东深圳",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录8年"
+          ],
+          "satisfiedRate": "0",
+          "monthlyOrders": 10,
+          "supportProofing": true,
+          "score": "0.8215997815132141"
+        },
+        {
+          "companyName": "深圳市硕麦科技有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2223099469096872ec",
+          "cooperationMode": [
+            "OEM",
+            "ODM"
+          ],
+          "services": [
+            "来图加工",
+            "来样加工",
+            "包工包料"
+          ],
+          "location": "",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "新入驻工厂"
+          ],
+          "satisfiedRate": "",
+          "monthlyOrders": 30,
+          "supportProofing": true,
+          "score": "0.8385933637619019"
+        },
+        {
+          "companyName": "东莞市皓晨电子有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-22209009024808c648",
+          "cooperationMode": [
+            "OEM"
+          ],
+          "services": [
+            "清加工",
+            "来样加工",
+            "来图加工"
+          ],
+          "location": "广东东莞",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "新入驻工厂",
+            "响应及时"
+          ],
+          "satisfiedRate": "高好评率",
+          "monthlyOrders": 50,
+          "supportProofing": true,
+          "score": "53.675716400146484"
+        },
+        {
+          "companyName": "东莞市泛亚星辰电子有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2208840115902a5977",
+          "cooperationMode": [
+            "OEM",
+            "CMT",
+            "ODM",
+            "OBM"
+          ],
+          "services": [
+            "清加工",
+            "包工包料",
+            "来样加工"
+          ],
+          "location": "广东东莞",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录6年",
+            "响应及时"
+          ],
+          "satisfiedRate": "高好评率",
+          "monthlyOrders": 686,
+          "supportProofing": true,
+          "score": "53.42525100708008"
+        },
+        {
+          "companyName": "深圳市帧芯科技有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-222165620254025f77",
+          "cooperationMode": [
+            "OEM",
+            "ODM",
+            "OBM",
+            "CMT",
+            "其他"
+          ],
+          "services": [
+            "包工包料"
+          ],
+          "location": "广东深圳",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "新入驻工厂",
+            "回头客多"
+          ],
+          "satisfiedRate": "0",
+          "monthlyOrders": 10,
+          "supportProofing": true,
+          "score": "0.840356707572937"
+        },
+        {
+          "companyName": "东莞市常平胜源电子厂（个体工商户）",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-1883056502",
+          "cooperationMode": [
+            "OEM"
+          ],
+          "services": [
+            "轻加工",
+            "包工包料",
+            "来图加工",
+            "来样加工"
+          ],
+          "location": "广东东莞",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录14年"
+          ],
+          "satisfiedRate": "0",
+          "monthlyOrders": 11,
+          "supportProofing": true,
+          "score": "0.8270990252494812"
+        },
+        {
+          "companyName": "深圳市湖江科技有限公司",
+          "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2216970561250e034c",
+          "cooperationMode": [
+            "OEM",
+            "ODM",
+            "OBM",
+            "其他"
+          ],
+          "services": [
+            "清加工",
+            "包工包料",
+            "来样加工",
+            "来图加工"
+          ],
+          "location": "广东深圳",
+          "factoryLevel": "无牌工厂",
+          "factoryType": [],
+          "recTags": [
+            "收录3年",
+            "响应及时"
+          ],
+          "satisfiedRate": "高好评率",
+          "monthlyOrders": 98,
+          "supportProofing": true,
+          "score": "52.12392807006836"
+        }
+      ]
+    }
+  },
+  "image_compare": {
+    "success": true,
+    "markdown": "### 同款比价结果\n\n从 20 个同款中选出 3 款对比：\n\n| 维度 | 推荐 1 (销量最高) | 推荐 2 (价格最低) | 推荐 3 (综合最优) |\n|:-----|:------|:------|:------|\n| 商品 | 跨境现货新款R36S掌上游戏机经典掌机怀旧复古街机厂家货源批发 | 跨境专供r36s掌上游戏机开源系统复古FC街机便携高清超长续航掌机 | 跨境R36S主板V30原装正版R36S开源掌机双芯片内置WIFI联机对战 |\n| 💰 单价 | ￥105.0 | ￥98.0 | ￥155.0 |\n| 📦 规格 | 透紫色 64G-2 万+游戏 | 紫色64G | 透黑色V30主板双芯片内置WI-FI 64G |\n| ⭐ 严选指数 | 4.66 | 3.13 | 4.79 |\n| 📊 起批量 | 2 | 2 | 2 |\n| 销量 | 1000 | 40 | 400 |\n| 库存 | 有货 | 有货 | 有货 |\n| 服务 | 明天达、48小时发货、先采后付、退货包运费 | 明天达、48小时发货、退货包运费 | 明天达、48小时发货、先采后付、退货包运费 |\n| 卖点 | 单人、全新、简装版 | 单人、全新、简装版 | 单人、全新、简装版 |\n| 供应商 | 深圳市酷孩电子有限公司 | 顺恒潮玩(深圳)科技.. | 深圳市酷孩电子有限公司 |\n| 链接 | [查看](https://detail.1688.com/offer/1008201869288.html) | [查看](https://detail.1688.com/offer/1054092517848.html) | [查看](https://detail.1688.com/offer/1029395937034.html) |",
+    "data": {
+      "data": {
+        "success": true,
+        "source_image": "https://cbu01.alicdn.com/img/ibank/O1CN01jfvipq1uo4P2sM1p7_!!2221417546083-0-cib.jpg",
+        "compare_products": [
+          {
+            "product_id": "1008201869288",
+            "title": "跨境现货新款R36S掌上游戏机经典掌机怀旧复古街机厂家货源批发",
+            "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01jfvipq1uo4P2sM1p7_!!2221417546083-0-cib.jpg",
+            "detail_url": "https://detail.1688.com/offer/1008201869288.html?&object_id=1008201869288",
+            "similarity_score": 0.9996093750000001,
+            "price": 105.0,
+            "sku_id": 6119587588380,
+            "sku_title": "透紫色 64G-2 万+游戏",
+            "yx_index": 4.66,
+            "quantity_begin": 2,
+            "unit": "",
+            "supplier": "深圳市酷孩电子有限公司",
+            "sold_count": 1000,
+            "stock_amount": 38442,
+            "user_id": "",
+            "member_id": "",
+            "category_id": null,
+            "promotion_tags": [
+              "下单返拿样费"
+            ],
+            "service_infos": [
+              {
+                "color": "#22AC60",
+                "type": "预计达",
+                "value": "明天达"
+              },
+              {
+                "color": "#22AC60",
+                "type": "发货保障",
+                "value": "48小时发货"
+              },
+              {
+                "type": "赊账服务",
+                "value": "先采后付"
+              },
+              {
+                "type": "保险",
+                "value": "退货包运费"
+              }
+            ],
+            "selling_points": [
+              {
+                "type": "industryCPV",
+                "value": "单人"
+              },
+              {
+                "type": "industryCPV",
+                "value": "全新"
+              },
+              {
+                "type": "industryCPV",
+                "value": "简装版"
+              }
+            ],
+            "_compare_label": "销量最高"
+          },
+          {
+            "product_id": "1054092517848",
+            "title": "跨境专供r36s掌上游戏机开源系统复古FC街机便携高清超长续航掌机",
+            "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01Is0daj1WX4w3MI9J7_!!2222448832797-0-cib.jpg",
+            "detail_url": "https://detail.1688.com/offer/1054092517848.html?&object_id=1054092517848",
+            "similarity_score": 0.856749375,
+            "price": 98.0,
+            "sku_id": 6257846863000,
+            "sku_title": "紫色64G",
+            "yx_index": 3.13,
+            "quantity_begin": 2,
+            "unit": "",
+            "supplier": "顺恒潮玩(深圳)科技有限公司",
+            "sold_count": 40,
+            "stock_amount": 1820,
+            "user_id": "",
+            "member_id": "",
+            "category_id": null,
+            "promotion_tags": [],
+            "service_infos": [
+              {
+                "color": "#22AC60",
+                "type": "预计达",
+                "value": "明天达"
+              },
+              {
+                "color": "#22AC60",
+                "type": "发货保障",
+                "value": "48小时发货"
+              },
+              {
+                "type": "保险",
+                "value": "退货包运费"
+              }
+            ],
+            "selling_points": [
+              {
+                "type": "industryCPV",
+                "value": "单人"
+              },
+              {
+                "type": "industryCPV",
+                "value": "全新"
+              },
+              {
+                "type": "industryCPV",
+                "value": "简装版"
+              }
+            ],
+            "_compare_label": "价格最低"
+          },
+          {
+            "product_id": "1029395937034",
+            "title": "跨境R36S主板V30原装正版R36S开源掌机双芯片内置WIFI联机对战",
+            "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01IsvDYS7wlzK2AwqG_!!2221417546083-0-cib.jpg",
+            "detail_url": "https://detail.1688.com/offer/1029395937034.html?&object_id=1029395937034",
+            "similarity_score": 0.9849387500000001,
+            "price": 155.0,
+            "sku_id": 6322742767505,
+            "sku_title": "透黑色V30主板双芯片内置WI-FI 64G",
+            "yx_index": 4.79,
+            "quantity_begin": 2,
+            "unit": "",
+            "supplier": "深圳市酷孩电子有限公司",
+            "sold_count": 400,
+            "stock_amount": 239982,
+            "user_id": "",
+            "member_id": "",
+            "category_id": null,
+            "promotion_tags": [
+              "下单返拿样费"
+            ],
+            "service_infos": [
+              {
+                "color": "#22AC60",
+                "type": "预计达",
+                "value": "明天达"
+              },
+              {
+                "color": "#22AC60",
+                "type": "发货保障",
+                "value": "48小时发货"
+              },
+              {
+                "type": "赊账服务",
+                "value": "先采后付"
+              },
+              {
+                "type": "保险",
+                "value": "退货包运费"
+              }
+            ],
+            "selling_points": [
+              {
+                "type": "industryCPV",
+                "value": "单人"
+              },
+              {
+                "type": "industryCPV",
+                "value": "全新"
+              },
+              {
+                "type": "industryCPV",
+                "value": "简装版"
+              }
+            ],
+            "_compare_label": "综合最优"
+          }
+        ],
+        "search_type": "compare",
+        "total_candidates": 20,
+        "total_compared": 3
+      }
+    }
+  },
+  "profit_calc": {
+    "success": true,
+    "markdown": "### 💰 利润核算\n\n| 项目 | 数值 |\n|:-----|-----:|\n| 采购价（¥110.0 ÷ 汇率7.2） | $15.28 |\n| 售价 | $59.99 |\n| 平台佣金（15.0%） | $9.00 |\n| FBA 配送费 | $4.99 |\n| **广告前毛利** | **$30.72** |\n| **广告前毛利率** | **51.2%** |\n| **保本 ACoS** | **51.2%** |\n| CPC（实际） | $0.80 |\n| **CPC 上限**（保本 ACoS × 售价 × 转化率10%） | **$3.07** |\n| 广告后单件利润（CPC 0.80 / 转化率 10%） | $22.72 ✅ 有利润 |\n\n> ✅ CPC $0.80 ≤ 上限 $3.07，广告开得起来",
+    "data": {
+      "profit": {
+        "price": 59.99,
+        "cost_usd": 15.28,
+        "referral_fee": 9.0,
+        "referral_rate": 15.0,
+        "fba_fee": 4.99,
+        "first_mile_usd": 0.0,
+        "gross_profit": 30.72,
+        "gross_margin": 0.5121,
+        "breakeven_acos": 0.5121,
+        "cpc_cap": 3.07,
+        "cpc": 0.8,
+        "conversion": 0.1,
+        "ad_cost_per_order": 8.0,
+        "profit_after_ad": 22.72
+      }
+    }
+  },
+  "design_brief": {
+    "success": true,
+    "markdown": "## 🎨 图案设计简报：R36S 复古掌机\n\n### 1. 设计输入\n- 产品：R36S 复古掌机\n- 主题方向：复古街机像素风\n\n### 2. 生成提示词骨架（Agent 按此拼装完整提示词）\n\n```text\n俯视平铺视角，长方形整体构图，\n画面中线分隔，两侧功能区左右镜像对称，\n主题元素：复古街机像素风，\n配色：#2E2A33,#E8DFD0,#C46A4A，\n平面印刷效果（禁止 3D 凸起/按钮质感），\n画面中部适当留白，\n角落放置小号品牌字（拼写须精确校验），\n风格：<扁平插画/手绘/极简…>，\n禁止任何 IP/卡通形象/影视元素/商标。\n```\n\n### 3. 出图检查清单（逐张过，不合格重出）\n- [ ] 拼写：所有文字逐字符核对\n- [ ] 比例：长宽比与实际产品一致（下单尺寸为准）\n- [ ] IP 风险：无任何受保护形象/商标元素\n- [ ] 留白：中部不过载\n- [ ] 质感：平面印刷，非 3D 凸起\n- [ ] 主题融合：元素服务于主题，不做堆砌\n\n### 4. 出图执行（任选其一）\n- 本环境内置图像生成工具：把上面骨架拼成完整提示词后直接生成初稿\n- 外部视觉 Bot（Codex / GPT Image 2 / LinkFox）：额度不足时切换备用渠道接着出\n- 局部修改：用原图做局部编辑，不要每次推倒重来\n\n> 差评预防（来自评论分析的常见雷区）：图案与实物不符、比想象中小、卷边不平——出图前与工厂确认印刷工艺与实物一致性。",
+    "data": {
+      "brief": {
+        "product": "R36S 复古掌机",
+        "theme": "复古街机像素风",
+        "colors": "#2E2A33,#E8DFD0,#C46A4A",
+        "refs": [],
+        "notes": ""
+      }
+    }
+  }
+}
