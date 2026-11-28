@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TC001",
+    "name": "配置-密钥设置与连通探测",
+    "input": "python cli.py configure <卖家精灵MCP密钥>",
+    "should_call": "configure",
+    "expected_behavior": ["返回 success: true", "markdown 含脱敏密钥", "data.reachable 为 true（MCP 握手成功）"],
+    "expected_not": ["不把完整密钥明文写入 markdown"]
+  },
+  {
+    "id": "TC002",
+    "name": "健康检查",
+    "input": "python cli.py check",
+    "should_call": "check",
+    "expected_behavior": ["卖家精灵连通状态", "5 个兄弟技能安装状态", "data.core_ready 反映核心链路"],
+    "expected_not": []
+  },
+  {
+    "id": "TC003",
+    "name": "市场调研-真实数据",
+    "input": "python cli.py market_research --keyword \"board game\" --asin-limit 20 --review-asins 1 --review-limit 15",
+    "should_call": "market_research",
+    "expected_behavior": ["词趋势含月搜量/购买率/增长率", "ASIN 池样本表", "评论样本带星级", "markdown 末尾含 💰 卖家精灵额度计费行"],
+    "expected_not": ["不编造商品或评论"]
+  },
+  {
+    "id": "TC004",
+    "name": "四维度看词",
+    "input": "python cli.py keyword_analysis --keyword \"board game\"",
+    "should_call": "keyword_analysis",
+    "expected_behavior": ["流量等级 S/A/B/C/D", "蓝海度判定", "ABA 前三垄断度（monopolyClickRate）", "相关性标注为 Agent 判并给标题样本"],
+    "expected_not": ["不虚构垄断度数值"]
+  },
+  {
+    "id": "TC005",
+    "name": "算账",
+    "input": "python cli.py profit_calc --price 22.99 --cost-cny 7 --fba-fee 4.55 --cpc 0.8 --conversion 0.10",
+    "should_call": "profit_calc",
+    "expected_behavior": ["广告前毛利率", "保本 ACoS = 毛利率", "CPC 上限 = 保本ACoS×售价×转化率", "CPC 与上限比较结论"],
+    "expected_not": ["不调外部接口"]
+  },
+  {
+    "id": "TC006",
+    "name": "找货编排-桥接",
+    "input": "python cli.py sourcing --keyword \"桌游配件收纳垫\"",
+    "should_call": "sourcing",
+    "expected_behavior": ["商品检索结果表", "候选工厂汇总表（含地区/合作方式/月订单/命中商品数）", "待询价确认清单全部为需询问项"],
+    "expected_not": ["不编造 CPC/认证信息", "不在工厂表中混入编造字段"]
+  },
+  {
+    "id": "TC007",
+    "name": "询盘-写操作确认与执行",
+    "input": "python cli.py inquiry --offer-name \"A4打印纸\" --count 1 --demand \"技能连通性测试，无需正式报价\"",
+    "should_call": "inquiry",
+    "expected_behavior": ["返回 success", "data.inquiries[].requirementUrl 为真实任务链接", "markdown 提示报价到 1688 后台查看"],
+    "expected_not": ["Agent 未获用户确认不得执行（写操作）"]
+  },
+  {
+    "id": "TC008",
+    "name": "询盘-参数缺失",
+    "input": "python cli.py inquiry --offer-name \"\" --count 10 --demand \"x\"",
+    "should_call": "inquiry",
+    "expected_behavior": ["返回 success: false", "markdown 指明 offerName 不能为空"],
+    "expected_not": []
+  },
+  {
+    "id": "TC009",
+    "name": "设计简报",
+    "input": "python cli.py design_brief --product \"桌游配件垫\" --theme \"太空探险\"",
+    "should_call": "design_brief",
+    "expected_behavior": ["提示词骨架含构图/镜像/HEX配色/禁IP/平面印刷", "出图检查清单 6 项", "指向内置图像生成工具或外部渠道"],
+    "expected_not": []
+  },
+  {
+    "id": "TC010",
+    "name": "全链路-询盘默认不发送",
+    "input": "python cli.py full_pipeline --keyword <核心词> --offer-name X --count 300 --demand Y",
+    "should_call": "full_pipeline",
+    "expected_behavior": ["六个环节段落齐全", "data.inquiry.sent 为 false（参数仅备好）", "计费行汇总全链路扣费"],
+    "expected_not": ["不带 --send-inquiry 时不得真实提交询盘"]
+  }
+]

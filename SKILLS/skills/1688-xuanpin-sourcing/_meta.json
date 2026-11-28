@@ -1,0 +1,41 @@
+{
+  "slug": "1688-xuanpin-sourcing",
+  "version": "1.0.0",
+  "publishedAt": null,
+  "publisher": "self-published",
+  "license": "MIT-0",
+  "entry": "SKILL.md",
+  "cli": "cli.py",
+  "language": "python",
+  "requirements": ["python3", "requests>=2.28.0"],
+  "env": {
+    "SELLERSPRITE_SECRET_KEY": "卖家精灵 MCP v2 密钥（也可用 cli.py configure 持久化）",
+    "SELLERSPRITE_MCP_URL": "可选：自定义 MCP endpoint（默认 v2）",
+    "SKILLS_FAMILY_ROOT": "可选：技能族根目录（默认本技能上一级）"
+  },
+  "dependencies": {
+    "required": [
+      {
+        "slug": "1688-product-find",
+        "usedBy": ["sourcing"],
+        "purpose": "1688 文字搜/以图搜找货",
+        "install": "https://wry-manatee-359.convex.site/api/v1/download?slug=1688-product-find"
+      },
+      {
+        "slug": "1688-source-suppliers",
+        "usedBy": ["sourcing"],
+        "purpose": "1688 供应商/工厂查询",
+        "install": "https://wry-manatee-359.convex.site/api/v1/download?slug=1688-source-suppliers"
+      },
+      {
+        "slug": "1688-sourcing-inquiry",
+        "usedBy": ["inquiry"],
+        "purpose": "1688 批量采购询盘（写操作）",
+        "install": "https://wry-manatee-359.convex.site/api/v1/download?slug=1688-sourcing-inquiry"
+      }
+    ],
+    "optional": [],
+    "layoutRule": "依赖须与本技能同级安装（<skillsRoot>/<slug>/cli.py）；或用 SKILLS_FAMILY_ROOT 指定根目录",
+    "readinessCheck": "python cli.py check → data.core_ready"
+  }
+}

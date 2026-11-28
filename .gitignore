@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local reports (generated)
+*.xlsx
+*.csv
+
+# API Keys and secrets
+.env
+.env.local
+/西柚洞察
+
+# 密钥防护：技能本机配置目录与 AK 存储永远不入库
+workspace/
+.1688-AK/
+.sellersprite.json
+.ak_store.json
