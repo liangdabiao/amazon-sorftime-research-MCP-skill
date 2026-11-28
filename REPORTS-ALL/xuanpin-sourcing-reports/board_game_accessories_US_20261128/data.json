@@ -1,0 +1,2661 @@
+{
+  "meta": {
+    "generated_by": "1688-xuanpin-sourcing full_pipeline",
+    "date": "2026-11-28",
+    "keyword": "board game accessories",
+    "marketplace": "US",
+    "sourcing_keyword": "桌游配件收纳垫",
+    "inquiry_sent": false
+  },
+  "market": {
+    "keyword": "board game accessories",
+    "marketplace": "US",
+    "trend": {
+      "series": {
+        "searchVolume": [
+          {
+            "date": "2023-11",
+            "value": 7685
+          },
+          {
+            "date": "2023-12",
+            "value": 12203
+          },
+          {
+            "date": "2024-01",
+            "value": 4322
+          },
+          {
+            "date": "2024-02",
+            "value": 3670
+          },
+          {
+            "date": "2024-03",
+            "value": 2690
+          },
+          {
+            "date": "2024-04",
+            "value": 2447
+          },
+          {
+            "date": "2024-05",
+            "value": 2671
+          },
+          {
+            "date": "2024-06",
+            "value": 2691
+          },
+          {
+            "date": "2024-07",
+            "value": 2937
+          },
+          {
+            "date": "2024-08",
+            "value": 2126
+          },
+          {
+            "date": "2024-09",
+            "value": 2313
+          },
+          {
+            "date": "2024-10",
+            "value": 2793
+          },
+          {
+            "date": "2024-11",
+            "value": 5553
+          },
+          {
+            "date": "2024-12",
+            "value": 9732
+          },
+          {
+            "date": "2025-01",
+            "value": 3450
+          },
+          {
+            "date": "2025-02",
+            "value": 2571
+          },
+          {
+            "date": "2025-03",
+            "value": 2043
+          },
+          {
+            "date": "2025-04",
+            "value": 1823
+          },
+          {
+            "date": "2025-05",
+            "value": 1972
+          },
+          {
+            "date": "2025-06",
+            "value": 2339
+          },
+          {
+            "date": "2025-07",
+            "value": 2274
+          },
+          {
+            "date": "2025-08",
+            "value": 2105
+          },
+          {
+            "date": "2025-09",
+            "value": 1881
+          },
+          {
+            "date": "2025-10",
+            "value": 2291
+          },
+          {
+            "date": "2025-11",
+            "value": 5333
+          },
+          {
+            "date": "2025-12",
+            "value": 8833
+          },
+          {
+            "date": "2026-01",
+            "value": 3337
+          },
+          {
+            "date": "2026-02",
+            "value": 2719
+          },
+          {
+            "date": "2026-03",
+            "value": 2023
+          },
+          {
+            "date": "2026-04",
+            "value": 1830
+          },
+          {
+            "date": "2026-05",
+            "value": 1891
+          },
+          {
+            "date": "2026-06",
+            "value": 2976
+          },
+          {
+            "date": "2026-07",
+            "value": 2243
+          },
+          {
+            "date": "2026-08",
+            "value": 2097
+          },
+          {
+            "date": "2026-09",
+            "value": 1952
+          },
+          {
+            "date": "2026-10",
+            "value": 2245
+          }
+        ],
+        "purchaseVolume": [
+          {
+            "date": "2023-11",
+            "value": 447
+          },
+          {
+            "date": "2023-12",
+            "value": 715
+          },
+          {
+            "date": "2024-01",
+            "value": 265
+          },
+          {
+            "date": "2024-02",
+            "value": 341
+          },
+          {
+            "date": "2024-03",
+            "value": 246
+          },
+          {
+            "date": "2024-04",
+            "value": 218
+          },
+          {
+            "date": "2024-05",
+            "value": 154
+          },
+          {
+            "date": "2024-06",
+            "value": 167
+          },
+          {
+            "date": "2024-07",
+            "value": 179
+          },
+          {
+            "date": "2024-08",
+            "value": 127
+          },
+          {
+            "date": "2024-09",
+            "value": 139
+          },
+          {
+            "date": "2024-10",
+            "value": 170
+          },
+          {
+            "date": "2024-11",
+            "value": 357
+          },
+          {
+            "date": "2024-12",
+            "value": 617
+          },
+          {
+            "date": "2025-01",
+            "value": 216
+          },
+          {
+            "date": "2025-02",
+            "value": 161
+          },
+          {
+            "date": "2025-03",
+            "value": 123
+          },
+          {
+            "date": "2025-04",
+            "value": 108
+          },
+          {
+            "date": "2025-05",
+            "value": 114
+          },
+          {
+            "date": "2025-06",
+            "value": 141
+          },
+          {
+            "date": "2025-07",
+            "value": 145
+          },
+          {
+            "date": "2025-08",
+            "value": 127
+          },
+          {
+            "date": "2025-09",
+            "value": 115
+          },
+          {
+            "date": "2025-10",
+            "value": 134
+          },
+          {
+            "date": "2025-11",
+            "value": 315
+          },
+          {
+            "date": "2025-12",
+            "value": 514
+          },
+          {
+            "date": "2026-01",
+            "value": 193
+          },
+          {
+            "date": "2026-02",
+            "value": 161
+          },
+          {
+            "date": "2026-03",
+            "value": 120
+          },
+          {
+            "date": "2026-04",
+            "value": 106
+          },
+          {
+            "date": "2026-05",
+            "value": 117
+          },
+          {
+            "date": "2026-06",
+            "value": 191
+          },
+          {
+            "date": "2026-07",
+            "value": 130
+          },
+          {
+            "date": "2026-08",
+            "value": 124
+          },
+          {
+            "date": "2026-09",
+            "value": 118
+          },
+          {
+            "date": "2026-10",
+            "value": 142
+          }
+        ],
+        "purchaseRate": [
+          {
+            "date": "2023-11",
+            "value": 0.0582
+          },
+          {
+            "date": "2023-12",
+            "value": 0.0586
+          },
+          {
+            "date": "2024-01",
+            "value": 0.0615
+          },
+          {
+            "date": "2024-02",
+            "value": 0.093
+          },
+          {
+            "date": "2024-03",
+            "value": 0.0917
+          },
+          {
+            "date": "2024-04",
+            "value": 0.0891
+          },
+          {
+            "date": "2024-05",
+            "value": 0.0577
+          },
+          {
+            "date": "2024-06",
+            "value": 0.0621
+          },
+          {
+            "date": "2024-07",
+            "value": 0.0612
+          },
+          {
+            "date": "2024-08",
+            "value": 0.0601
+          },
+          {
+            "date": "2024-09",
+            "value": 0.0601
+          },
+          {
+            "date": "2024-10",
+            "value": 0.0612
+          },
+          {
+            "date": "2024-11",
+            "value": 0.0644
+          },
+          {
+            "date": "2024-12",
+            "value": 0.0635
+          },
+          {
+            "date": "2025-01",
+            "value": 0.0627
+          },
+          {
+            "date": "2025-02",
+            "value": 0.063
+          },
+          {
+            "date": "2025-03",
+            "value": 0.0604
+          },
+          {
+            "date": "2025-04",
+            "value": 0.0593
+          },
+          {
+            "date": "2025-05",
+            "value": 0.0579
+          },
+          {
+            "date": "2025-06",
+            "value": 0.0604
+          },
+          {
+            "date": "2025-07",
+            "value": 0.064
+          },
+          {
+            "date": "2025-08",
+            "value": 0.0604
+          },
+          {
+            "date": "2025-09",
+            "value": 0.0615
+          },
+          {
+            "date": "2025-10",
+            "value": 0.0586
+          },
+          {
+            "date": "2025-11",
+            "value": 0.0592
+          },
+          {
+            "date": "2025-12",
+            "value": 0.0582
+          },
+          {
+            "date": "2026-01",
+            "value": 0.0581
+          },
+          {
+            "date": "2026-02",
+            "value": 0.0595
+          },
+          {
+            "date": "2026-03",
+            "value": 0.0597
+          },
+          {
+            "date": "2026-04",
+            "value": 0.0584
+          },
+          {
+            "date": "2026-05",
+            "value": 0.0619
+          },
+          {
+            "date": "2026-06",
+            "value": 0.0644
+          },
+          {
+            "date": "2026-07",
+            "value": 0.0584
+          },
+          {
+            "date": "2026-08",
+            "value": 0.0592
+          },
+          {
+            "date": "2026-09",
+            "value": 0.0606
+          },
+          {
+            "date": "2026-10",
+            "value": 0.0636
+          }
+        ],
+        "yearlyGrowth": [
+          {
+            "date": "2023-11",
+            "value": 0.1765
+          },
+          {
+            "date": "2023-12",
+            "value": 0.3154
+          },
+          {
+            "date": "2024-01",
+            "value": -0.1717
+          },
+          {
+            "date": "2024-02",
+            "value": -0.0981
+          },
+          {
+            "date": "2024-03",
+            "value": 0.035
+          },
+          {
+            "date": "2024-04",
+            "value": -0.0093
+          },
+          {
+            "date": "2024-05",
+            "value": 0.1798
+          },
+          {
+            "date": "2024-06",
+            "value": 0.097
+          },
+          {
+            "date": "2024-07",
+            "value": -0.1462
+          },
+          {
+            "date": "2024-08",
+            "value": -0.3516
+          },
+          {
+            "date": "2024-09",
+            "value": -0.2662
+          },
+          {
+            "date": "2024-10",
+            "value": -0.2522
+          },
+          {
+            "date": "2024-11",
+            "value": -0.2774
+          },
+          {
+            "date": "2024-12",
+            "value": -0.2025
+          },
+          {
+            "date": "2025-01",
+            "value": -0.2018
+          },
+          {
+            "date": "2025-02",
+            "value": -0.2995
+          },
+          {
+            "date": "2025-03",
+            "value": -0.2405
+          },
+          {
+            "date": "2025-04",
+            "value": -0.255
+          },
+          {
+            "date": "2025-05",
+            "value": -0.2617
+          },
+          {
+            "date": "2025-06",
+            "value": -0.1308
+          },
+          {
+            "date": "2025-07",
+            "value": -0.2257
+          },
+          {
+            "date": "2025-08",
+            "value": -0.0099
+          },
+          {
+            "date": "2025-09",
+            "value": -0.1868
+          },
+          {
+            "date": "2025-10",
+            "value": -0.1797
+          },
+          {
+            "date": "2025-11",
+            "value": -0.0396
+          },
+          {
+            "date": "2025-12",
+            "value": -0.0924
+          },
+          {
+            "date": "2026-01",
+            "value": -0.0328
+          },
+          {
+            "date": "2026-02",
+            "value": 0.0576
+          },
+          {
+            "date": "2026-03",
+            "value": -0.0098
+          },
+          {
+            "date": "2026-04",
+            "value": 0.0038
+          },
+          {
+            "date": "2026-05",
+            "value": -0.0411
+          },
+          {
+            "date": "2026-06",
+            "value": 0.2723
+          },
+          {
+            "date": "2026-07",
+            "value": -0.0136
+          },
+          {
+            "date": "2026-08",
+            "value": -0.0038
+          },
+          {
+            "date": "2026-09",
+            "value": 0.0377
+          },
+          {
+            "date": "2026-10",
+            "value": -0.0201
+          }
+        ],
+        "threeMonthGrowth": [
+          {
+            "date": "2023-11",
+            "value": -0.0387
+          },
+          {
+            "date": "2023-12",
+            "value": 0.185
+          },
+          {
+            "date": "2024-01",
+            "value": -0.6458
+          },
+          {
+            "date": "2024-02",
+            "value": -0.6458
+          },
+          {
+            "date": "2024-03",
+            "value": -0.6458
+          },
+          {
+            "date": "2024-04",
+            "value": -0.267
+          },
+          {
+            "date": "2024-05",
+            "value": -0.267
+          },
+          {
+            "date": "2024-06",
+            "value": -0.0903
+          },
+          {
+            "date": "2024-07",
+            "value": 0.0075
+          },
+          {
+            "date": "2024-08",
+            "value": -0.2761
+          },
+          {
+            "date": "2024-09",
+            "value": -0.2761
+          },
+          {
+            "date": "2024-10",
+            "value": -0.2761
+          },
+          {
+            "date": "2024-11",
+            "value": 0.088
+          },
+          {
+            "date": "2024-12",
+            "value": 0.2075
+          },
+          {
+            "date": "2025-01",
+            "value": -0.6455
+          },
+          {
+            "date": "2025-02",
+            "value": -0.6455
+          },
+          {
+            "date": "2025-03",
+            "value": -0.6455
+          },
+          {
+            "date": "2025-04",
+            "value": -0.2548
+          },
+          {
+            "date": "2025-05",
+            "value": -0.2054
+          },
+          {
+            "date": "2025-06",
+            "value": -0.1077
+          },
+          {
+            "date": "2025-07",
+            "value": -0.0278
+          },
+          {
+            "date": "2025-08",
+            "value": -0.0743
+          },
+          {
+            "date": "2025-09",
+            "value": -0.1064
+          },
+          {
+            "date": "2025-10",
+            "value": -0.1064
+          },
+          {
+            "date": "2025-11",
+            "value": -0.1064
+          },
+          {
+            "date": "2025-12",
+            "value": 0.218
+          },
+          {
+            "date": "2026-01",
+            "value": -0.6222
+          },
+          {
+            "date": "2026-02",
+            "value": -0.6222
+          },
+          {
+            "date": "2026-03",
+            "value": -0.6222
+          },
+          {
+            "date": "2026-04",
+            "value": -0.256
+          },
+          {
+            "date": "2026-05",
+            "value": -0.256
+          },
+          {
+            "date": "2026-06",
+            "value": -0.0954
+          },
+          {
+            "date": "2026-07",
+            "value": -0.2463
+          },
+          {
+            "date": "2026-08",
+            "value": -0.2463
+          },
+          {
+            "date": "2026-09",
+            "value": -0.2463
+          },
+          {
+            "date": "2026-10",
+            "value": -0.0691
+          }
+        ]
+      },
+      "date_range": {
+        "startDate": "2023-11",
+        "endDate": "2026-10"
+      }
+    },
+    "market_stats": {
+      "count": 20,
+      "price_min": 13.99,
+      "price_median": 29.99,
+      "price_max": 405.84,
+      "avg_rating": 4.64,
+      "top_brands": [
+        [
+          "YOPCDJ",
+          7
+        ],
+        [
+          "MUNEXUFG",
+          3
+        ],
+        [
+          "ENHANCE",
+          3
+        ],
+        [
+          "bohunono",
+          2
+        ],
+        [
+          "Crazy Games",
+          1
+        ]
+      ],
+      "launch_months": [],
+      "total_sales_sample": 9714
+    },
+    "products": [
+      {
+        "amzUnitDate": "2026-01-15",
+        "asin": "B08X99TX8G",
+        "availableDate": "2021-05-17",
+        "averagePrice": 39.95,
+        "bestSellingVariant": false,
+        "brand": "Crazy Games",
+        "brandUrl": "/stores/CrazyGames/page/91874EB5-B301-40E3-B108-9ED7EB297C87?lp_asin=B08X99TX8G&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+        "bsr": 27993,
+        "bsrCr": -37.07,
+        "bsrCv": -7570,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 7.86,
+        "fulfillment": "FBA",
+        "highlight": "Leatherette Back Gammon Board Game Set - Travel Backgammon Set Board Encased with Accessories",
+        "imageUrl": "https://m.media-amazon.com/images/I/51yheH258kL._AC_US200_.jpg",
+        "monthlyRevenue": 22531.8,
+        "monthlySales": 564,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166225011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Board Games",
+        "parent": "B08NGX8XDF",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "15 x 10.7 x 2.4 inches",
+        "pkgWeight": "3.09 pounds",
+        "price": 39.95,
+        "primePrice": -1.0,
+        "rating": 4.6,
+        "ratingDelta": 0,
+        "ratingsCv": 15,
+        "ratingsRate": 2.66,
+        "reviewCount": 5036,
+        "salesGrowth": -7.12,
+        "sellerId": "A3KR52NZ86GQXB",
+        "sellerName": "Crazy-Games",
+        "sellerNation": "US",
+        "sellers": 1,
+        "sku": "Color: Blue | Size: Medium",
+        "subcategories": [
+          {
+            "code": "166225011",
+            "label": "Board Games (Toys & Games)",
+            "rank": 860
+          }
+        ],
+        "title": "Premium Backgammon 15 Inches Medium Blue - Backgammon Sets for Adults and Kids - Leatherette Back Gammon Board Game Set - Travel Backgammon Set Board Encased with Accessories"
+      },
+      {
+        "amzUnitDate": "2026-03-12",
+        "asin": "B0G8ZZ6BJ1",
+        "availableDate": "2026-01-06",
+        "averagePrice": 29.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0G8ZZ6BJ1&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.37,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Xj4SZ+FZL._AC_US200_.jpg",
+        "monthlyRevenue": 17304.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "15 x 12 x 4.2 inches",
+        "pkgWeight": "3.55 pounds",
+        "price": 29.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Black | Size: X-Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs XL Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "asin": "B0GXYSDB2G",
+        "availableDate": "2026-06-30",
+        "averagePrice": 29.99,
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0GXYSDB2G&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.02,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51h+rnM1LsL._AC_US200_.jpg",
+        "monthlyRevenue": 17304.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "13.1 x 9.6 x 4.1 inches",
+        "pkgWeight": "2.82 pounds",
+        "price": 29.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Black | Size: XX-Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "amzUnitDate": "2026-09-18",
+        "asin": "B0GXYHW723",
+        "availableDate": "2026-06-29",
+        "averagePrice": 29.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0GXYHW723&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.19,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41kjrh7N89L._AC_US200_.jpg",
+        "monthlyRevenue": 17304.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "13 x 9.6 x 4.6 inches",
+        "pkgWeight": "2.78 pounds",
+        "price": 29.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: 8 Color | Size: XX-Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "amzUnitDate": "2026-11-17",
+        "asin": "B0G8YR1Z18",
+        "availableDate": "2026-01-06",
+        "averagePrice": 29.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0G8YR1Z18&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.54,
+        "fulfillment": "FBA",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71FOlNck8wL._AC_US200_.jpg",
+        "monthlyRevenue": 17304.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "14.8 x 11.4 x 4.8 inches",
+        "pkgWeight": "3.46 pounds",
+        "price": 29.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: 8 Color | Size: X-Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs XL Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag (8 Color, X-Large)"
+      },
+      {
+        "amzSales": 6995.0,
+        "amzUnitDate": "2026-11-25",
+        "asin": "B0HMNHPBBS",
+        "availableDate": "2026-11-03",
+        "averagePrice": 18.14,
+        "bestSellingVariant": true,
+        "brand": "MUNEXUFG",
+        "brandUrl": "/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=MUNEXUFG",
+        "bsr": 3102,
+        "bsrCr": 36.72,
+        "bsrCv": 1800,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 3.63,
+        "fulfillment": "FBA",
+        "highlight": "Official NMJL 2026 National Mah Jongg League Standard Hands, Compact Travel American Mahjong Set for Beginners Complete Pack",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71jdHiGyuuL._AC_US200_.jpg",
+        "monthlyRevenue": 16829.97,
+        "monthlySales": 1203,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166248011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Tile Games",
+        "parent": "B0HNGWT2XQ",
+        "pkgDimensionType": "SS",
+        "pkgDimensions": "6.1 x 4.8 x 0.3 inches",
+        "pkgWeight": "0.11 pounds",
+        "price": 13.99,
+        "primePrice": -1.0,
+        "rating": 5.0,
+        "ratingDelta": 0,
+        "ratingsCv": 0,
+        "ratingsRate": 0.0,
+        "reviewCount": 11,
+        "sellerId": "A3J2M9KISQ7C9M",
+        "sellerName": "YANHUI US",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "subcategories": [
+          {
+            "code": "166248011",
+            "label": "Domino & Tile Games",
+            "rank": 489
+          }
+        ],
+        "title": "4-Pack Mahjong Cards 2026, Large Print American Mah Jongg Reference Cards, Red, Tabletop Game Accessories for Adults, Family Game Night Supplies, Board Games for Adults and Senior Players"
+      },
+      {
+        "asin": "B0FMXTLHX6",
+        "availableDate": "2025-11-09",
+        "averagePrice": 25.99,
+        "badges": [
+          "AMAZONS_CHOICE",
+          "NEW_RELEASE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "Yhtrg",
+        "brandUrl": "/stores/towelsbagnotebook/page/1AED340D-F017-4D28-90A9-F89DC01A7E9A?lp_asin=B0FMXTLHX6&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto&bl_grd_status=override",
+        "bsr": 27751,
+        "bsrCr": -11.41,
+        "bsrCv": -2841,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LB",
+        "fba": 11.19,
+        "fulfillment": "FBA",
+        "highlight": "Gifts for Mahjong Players,Traditional Oriental Chinoiserie Anti-Slip Table Cover Tablecloth for Poker Board Card Tile Game",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/419Hnwx4CAL._AC_US200_.jpg",
+        "monthlyRevenue": 15308.11,
+        "monthlySales": 589,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166221011:24219910011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Game Accessories:Game Mats & Boards",
+        "parent": "B0HN7FY9B7",
+        "pkgDimensionType": "SB",
+        "pkgDimensions": "31.5 x 3 x 2 inches",
+        "pkgWeight": "2.14 pounds",
+        "price": 25.99,
+        "primePrice": 25.99,
+        "rating": 4.3,
+        "ratingDelta": 0,
+        "ratingsCv": 16,
+        "ratingsRate": 2.72,
+        "reviewCount": 157,
+        "salesGrowth": 2.37,
+        "sellerId": "A264BW37TAJDM9",
+        "sellerName": "shichenlunshangmao",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Country Southwest",
+        "subcategories": [
+          {
+            "code": "24219910011",
+            "label": "Game Mats & Boards",
+            "rank": 38
+          }
+        ],
+        "title": "Preppy Pink Western Mahjong Mat for Table 31.5 X 31.5 in, Mahjong Accessories and Gifts, Country Southwest Rodeo Cowboy Anti-Slip Table Cover Tablecloth for Poker Board Card Tile Game Dominoes"
+      },
+      {
+        "amzUnitDate": "2026-10-27",
+        "asin": "B0DJ73L7NS",
+        "availableDate": "2024-10-28",
+        "averagePrice": 25.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0DJ73L7NS&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.6,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51LrmNuF2wL._AC_US200_.jpg",
+        "monthlyRevenue": 14996.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "14.9 x 11.3 x 4.4 inches",
+        "pkgWeight": "3.13 pounds",
+        "price": 25.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Black | Size: Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs Large Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "amzSales": 10356.0,
+        "amzUnitDate": "2026-11-27",
+        "asin": "B0DJ737S6W",
+        "availableDate": "2024-12-13",
+        "averagePrice": 25.89,
+        "badges": [
+          "AMAZONS_CHOICE",
+          "NEW_RELEASE"
+        ],
+        "bestSellingVariant": true,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0DJ737S6W&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 8.85,
+        "fulfillment": "FBA",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/818sH6Fh1sL._AC_US200_.jpg",
+        "monthlyRevenue": 14938.53,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "15.4 x 12.2 x 4.5 inches",
+        "pkgWeight": "3 pounds",
+        "price": 25.89,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: 8 Color | Size: Large",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs 8 Colors Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Organizers and Storage Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "amzUnitDate": "2026-10-22",
+        "asin": "B0DJ7419FV",
+        "availableDate": "2024-11-20",
+        "averagePrice": 24.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "YOPCDJ",
+        "brandUrl": "/stores/YOPCDJ/page/CDBE072A-8EC9-493C-AABC-4DBC625CF6C6?lp_asin=B0DJ7419FV&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 107243,
+        "bsrCr": -24.08,
+        "bsrCv": -22375,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "LS",
+        "fba": 7.94,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/I/51et9Os+GoL._AC_US200_.jpg",
+        "monthlyRevenue": 14419.23,
+        "monthlySales": 577,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "1055398:1063306:1063314:16184243011",
+        "nodeLabelPath": "Home & Kitchen:Furniture:Kids' Furniture:Toy Bags & Nets",
+        "parent": "B0DLSJHJ3H",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "14.6 x 11.3 x 3 inches",
+        "pkgWeight": "2.43 pounds",
+        "price": 24.99,
+        "primePrice": -1.0,
+        "rating": 4.7,
+        "ratingDelta": 0,
+        "ratingsCv": 18,
+        "ratingsRate": 3.12,
+        "reviewCount": 386,
+        "salesGrowth": -2.11,
+        "sellerId": "A32B86YYV1PSPN",
+        "sellerName": "YOPCDJ",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: 8 Color | Size: Large and Small",
+        "subcategories": [
+          {
+            "code": "16184243011",
+            "label": "Toy Bags & Nets",
+            "rank": 44
+          }
+        ],
+        "title": "8 Packs 8 Colors Toy Storage Bags, Reusable Clear PVC Board Game Storage, Toy Storage Organizer Bags with Zipper for Building Blocks, Puzzle and Handmade Accessories, Clear Toiletry Bag"
+      },
+      {
+        "amzSales": 7499.5,
+        "amzUnitDate": "2026-11-28",
+        "asin": "B0FVKTZRQY",
+        "availableDate": "2025-11-12",
+        "averagePrice": 149.99,
+        "bestSellingVariant": true,
+        "brand": "TRUIHUA",
+        "brandUrl": "/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=TRUIHUA",
+        "bsr": 101769,
+        "bsrCr": -30.06,
+        "bsrCv": -23524,
+        "bsrId": "sporting-goods",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "EL15O",
+        "fba": 28.06,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/I/4134PvKbPlL._AC_US200_.jpg",
+        "monthlyRevenue": 13949.07,
+        "monthlySales": 93,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "3375251:10971181011:706808011:3397051:7427857011:3397171",
+        "nodeLabelPath": "Sports & Outdoors:Sports:Leisure Sports & Game Room:Billiards & Pool:Tables & Accessories:Tables",
+        "parent": "B0HRYP6L6D",
+        "pkgDimensionType": "LB",
+        "pkgDimensions": "49 x 27 x 4.7 inches",
+        "pkgWeight": "45 pounds",
+        "price": 149.99,
+        "primePrice": -1.0,
+        "rating": 4.1,
+        "ratingDelta": 0,
+        "ratingsCv": 6,
+        "ratingsRate": 6.45,
+        "reviewCount": 46,
+        "salesGrowth": -17.5,
+        "sellerId": "A10IEOOH0JON39",
+        "sellerName": "TRUIHUA",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "subcategories": [
+          {
+            "code": "3397171",
+            "label": "Billiard Tables",
+            "rank": 17
+          }
+        ],
+        "title": "6 in 1 Multi Game Table Folding Pool Table, Billiard, Hockey, Table Tennis, Bowling, Shuffle Board and Tic Tac Toe with All Accessories"
+      },
+      {
+        "asin": "B0H6MCWLYL",
+        "availableDate": "2026-06-29",
+        "averagePrice": 405.84,
+        "bestSellingVariant": false,
+        "brand": "ComeWay",
+        "brandUrl": "/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=ComeWay",
+        "bsr": 1224162,
+        "bsrCr": -96.53,
+        "bsrCv": -601273,
+        "bsrId": "home-garden",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "EL15O",
+        "fba": 112.96,
+        "fulfillment": "FBA",
+        "highlight": "Puzzle Table with 4 Sorting Trays, 2 Storage Drawers, 4 Universal Wheels and Protective Cover for Adults' Jigsaw Puzzle Fun",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/71so0--P8rL._AC_US200_.jpg",
+        "monthlyRevenue": 13392.72,
+        "monthlySales": 33,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166359011:166404011",
+        "nodeLabelPath": "Toys & Games:Puzzles:Puzzle Accessories",
+        "parent": "B0GCNNJCHM",
+        "pkgDimensionType": "EL7O",
+        "pkgDimensions": "68.7 x 39 x 5 inches",
+        "pkgWeight": "110 pounds",
+        "price": 405.84,
+        "primePrice": -1.0,
+        "rating": 5.0,
+        "ratingDelta": 0,
+        "ratingsCv": 0,
+        "ratingsRate": 0.0,
+        "reviewCount": 2,
+        "salesGrowth": -29.73,
+        "sellerName": "Amazon",
+        "sellerNation": "US",
+        "sellers": 1,
+        "sku": "Size: 56-inch",
+        "subcategories": [
+          {
+            "code": "3733301",
+            "label": "Game & Card Tables",
+            "rank": 35
+          }
+        ],
+        "title": "Foldable Pool Table, Compact Billiards Tables, Indoor Games Table for Family &amp; teenagers, Billiard Gaming Board with Full Accessories, Small Space Game Top for Dining Room &amp; Home Entertainment"
+      },
+      {
+        "asin": "B0GGVJMPSP",
+        "availableDate": "2026-02-11",
+        "averagePrice": 54.99,
+        "badges": [
+          "AMAZONS_CHOICE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "Forged Dice Co.",
+        "brandUrl": "/stores/ForgedDice/page/3C123D13-4B8E-4DC0-925D-A80E0D1C1A6F?lp_asin=B0GGVJMPSP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 58885,
+        "bsrCr": 11.19,
+        "bsrCv": 6949,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "SS",
+        "fba": 4.91,
+        "fulfillment": "FBA",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/814nYrGGucL._AC_US200_.jpg",
+        "monthlyRevenue": 12647.7,
+        "monthlySales": 230,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166221011:24219908011:1265808011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Game Accessories:Dice & Accessories:Role Playing Dice",
+        "parent": "B0GGX7KS9X",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "5.6 x 3.6 x 0.9 inches",
+        "pkgWeight": "0.71 pounds",
+        "price": 54.99,
+        "primePrice": -1.0,
+        "rating": 4.4,
+        "ratingDelta": 0,
+        "ratingsCv": 2,
+        "ratingsRate": 0.87,
+        "reviewCount": 213,
+        "salesGrowth": -2.45,
+        "sellerId": "A26APNE7RRC18V",
+        "sellerName": "2Fold Supply",
+        "sellerNation": "US",
+        "sellers": 1,
+        "sku": "Size: 20mm (Pack of 2)",
+        "subcategories": [
+          {
+            "code": "1265808011",
+            "label": "Role Playing Dice",
+            "rank": 152
+          }
+        ],
+        "title": "Forged Dice Co. Mystery Metal Dice Bag DND Dice Set Blind Surprise Bag - Contains 1 Complete Set of 7 Metal Dice D4, D6, D8, D10, D12, D20, D% for RPG Board Game and DND Accessories (Pack of 2)"
+      },
+      {
+        "amzSales": 6995.0,
+        "amzUnitDate": "2026-11-26",
+        "asin": "B0HN75XPVW",
+        "availableDate": "2026-11-11",
+        "averagePrice": 16.42,
+        "badges": [
+          "NEW_RELEASE"
+        ],
+        "bestSellingVariant": false,
+        "brand": "MUNEXUFG",
+        "brandUrl": "/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=MUNEXUFG",
+        "bsr": 4389,
+        "bsrCr": 67.6,
+        "bsrCv": 9142,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 3.63,
+        "fulfillment": "FBA",
+        "highlight": "Official NMJL 2026 National Mah Jongg League Standard Hands, Compact Travel American Mahjong Set for Beginners Complete Pack",
+        "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61uNqYNFgVL._AC_US200_.jpg",
+        "monthlyRevenue": 11961.45,
+        "monthlySales": 855,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166248011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Tile Games",
+        "parent": "B0HNGWT2XQ",
+        "pkgDimensionType": "SS",
+        "pkgDimensions": "6.1 x 4.8 x 0.3 inches",
+        "pkgWeight": "0.11 pounds",
+        "price": 13.99,
+        "primePrice": -1.0,
+        "rating": 4.6,
+        "ratingDelta": 0,
+        "ratingsCv": 4,
+        "ratingsRate": 0.47,
+        "reviewCount": 15,
+        "sellerId": "A3J2M9KISQ7C9M",
+        "sellerName": "YANHUI US",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "subcategories": [
+          {
+            "code": "166248011",
+            "label": "Domino & Tile Games",
+            "rank": 26
+          }
+        ],
+        "title": "4-Pack Mahjong Cards 2026, Large Print American Mah Jongg Reference Cards, Red, Tabletop Game Accessories for Adults, Family Game Night Supplies, Board Games for Adults and Senior Players"
+      },
+      {
+        "asin": "B0H2M7WWP7",
+        "availableDate": "2026-07-18",
+        "averagePrice": 19.54,
+        "bestSellingVariant": false,
+        "brand": "bohunono",
+        "brandUrl": "/stores/BOHUNONO/page/F6B49F1A-7DC3-4B4D-AFCD-042DCE48103B?lp_asin=B0H2M7WWP7&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 15030,
+        "bsrCr": 61.44,
+        "bsrCv": 23951,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 4.64,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41kNLeypfZL._AC_US200_.jpg",
+        "monthlyRevenue": 11313.66,
+        "monthlySales": 579,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166248011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Tile Games",
+        "parent": "B0H2LZTTK4",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "11.2 x 4.7 x 1.9 inches",
+        "pkgWeight": "0.68 pounds",
+        "price": 19.54,
+        "primePrice": -1.0,
+        "rating": 4.9,
+        "ratingDelta": 0,
+        "ratingsCv": 5,
+        "ratingsRate": 0.86,
+        "reviewCount": 42,
+        "salesGrowth": 44.72,
+        "sellerId": "A1X7Z8PV2XXZ4M",
+        "sellerName": "Bohunono",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Thick Stripes-purple_pink | Container type: Bag",
+        "subcategories": [
+          {
+            "code": "166248011",
+            "label": "Domino & Tile Games",
+            "rank": 91
+          }
+        ],
+        "title": "Mahjong Tile Bag with Kiss Lock, Mahjong Storage Pouch Mah Jong Bags for Tiles Board Game Pieces Game Party Travel Gatherings Accessories"
+      },
+      {
+        "asin": "B0HDSDP17P",
+        "availableDate": "2026-09-23",
+        "averagePrice": 19.54,
+        "bestSellingVariant": false,
+        "brand": "bohunono",
+        "brandUrl": "/stores/BOHUNONO/page/F6B49F1A-7DC3-4B4D-AFCD-042DCE48103B?lp_asin=B0HDSDP17P&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 15030,
+        "bsrCr": 61.44,
+        "bsrCv": 23951,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 4.64,
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/I/41xXM+tQrzL._AC_US200_.jpg",
+        "monthlyRevenue": 11313.66,
+        "monthlySales": 579,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166248011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Tile Games",
+        "parent": "B0H2LZTTK4",
+        "pkgDimensionType": "LS",
+        "pkgDimensions": "11.3 x 4.7 x 1.9 inches",
+        "pkgWeight": "0.66 pounds",
+        "price": 19.54,
+        "primePrice": -1.0,
+        "rating": 4.9,
+        "ratingDelta": 0,
+        "ratingsCv": 5,
+        "ratingsRate": 0.86,
+        "reviewCount": 42,
+        "salesGrowth": 44.72,
+        "sellerId": "A1X7Z8PV2XXZ4M",
+        "sellerName": "Bohunono",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "sku": "Color: Thick Stripes-light Purple_light Pink | Container type: Bag",
+        "subcategories": [
+          {
+            "code": "166248011",
+            "label": "Domino & Tile Games",
+            "rank": 91
+          }
+        ],
+        "title": "Mahjong Tile Bag with Kiss Lock, Mahjong Storage Pouch Mah Jong Bags for Tiles Board Game Pieces Game Party Travel Gatherings Accessories"
+      },
+      {
+        "amzSales": 699.5,
+        "amzUnitDate": "2026-11-28",
+        "asin": "B0HJCCK1GL",
+        "availableDate": "2026-09-22",
+        "averagePrice": 15.72,
+        "badges": [
+          "NEW_RELEASE"
+        ],
+        "bestSellingVariant": true,
+        "brand": "MUNEXUFG",
+        "brandUrl": "/s/ref=bl_dp_s_web_0?ie=UTF8&search-alias=aps&field-keywords=MUNEXUFG",
+        "bsr": 4389,
+        "bsrCr": -104.92,
+        "bsrCv": -6165,
+        "bsrId": "toys-and-games",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "O",
+        "fba": 3.63,
+        "fulfillment": "FBA",
+        "highlight": "Official NMJL 2026 National Mah Jongg League Standard Hands, Compact Travel American Mahjong Set for Beginners Complete Pack",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51L4hqF3sSL._AC_US200_.jpg",
+        "monthlyRevenue": 11233.97,
+        "monthlySales": 803,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166248011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Tile Games",
+        "parent": "B0HNGWT2XQ",
+        "pkgDimensionType": "SS",
+        "pkgDimensions": "6 x 4.7 x 0.3 inches",
+        "pkgWeight": "0.11 pounds",
+        "price": 13.99,
+        "primePrice": -1.0,
+        "rating": 4.6,
+        "ratingDelta": 0,
+        "ratingsCv": 2,
+        "ratingsRate": 0.25,
+        "reviewCount": 15,
+        "salesGrowth": 142.52,
+        "sellerId": "A3J2M9KISQ7C9M",
+        "sellerName": "YANHUI US",
+        "sellerNation": "CN",
+        "sellers": 1,
+        "subcategories": [
+          {
+            "code": "166248011",
+            "label": "Domino & Tile Games",
+            "rank": 503
+          }
+        ],
+        "title": "4-Pack Mahjong Cards 2026, Large Print American Mah Jongg Reference Cards, Red, Tabletop Game Accessories for Adults, Family Game Night Supplies, Board Games for Adults and Senior Players"
+      },
+      {
+        "asin": "B0B9J861GQ",
+        "availableDate": "2023-03-26",
+        "averagePrice": 179.99,
+        "bestSellingVariant": false,
+        "brand": "ENHANCE",
+        "brandUrl": "/stores/ENHANCEGaming/page/F0F93B96-373A-418B-8642-8447DADA65DC?lp_asin=B0B9J861GQ&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 404654,
+        "bsrCr": 48.81,
+        "bsrCv": 385858,
+        "bsrId": "fashion",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "SB",
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41luXpwgN6L._AC_US200_.jpg",
+        "monthlyRevenue": 8819.51,
+        "monthlySales": 49,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166225011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Board Games",
+        "parent": "B0B9RS48KV",
+        "price": 179.99,
+        "primePrice": -1.0,
+        "rating": 4.5,
+        "ratingDelta": 0,
+        "ratingsCv": 4,
+        "ratingsRate": 8.16,
+        "reviewCount": 677,
+        "salesGrowth": -11.76,
+        "sellerId": "A17IS3V46S4DN9",
+        "sellerName": "2nd Street Electronics",
+        "sellerNation": "US",
+        "sellers": 2,
+        "sku": "Color: Dragon Blue",
+        "subcategories": [
+          {
+            "code": "360832011",
+            "label": "Backpacks",
+            "rank": 3387
+          }
+        ],
+        "title": "ENHANCE Collector's Edition Board Game Backpack - Reinforced Rigid Board Game Storage with Padded Shoulder Straps, Carrying Handle, and Accessories Pockets for Dice, Card Games, More (Dragon Blue)"
+      },
+      {
+        "asin": "B0B9J6TMQH",
+        "availableDate": "2023-03-26",
+        "averagePrice": 179.99,
+        "bestSellingVariant": false,
+        "brand": "ENHANCE",
+        "brandUrl": "/stores/ENHANCEGaming/page/F0F93B96-373A-418B-8642-8447DADA65DC?lp_asin=B0B9J6TMQH&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 404654,
+        "bsrCr": 48.81,
+        "bsrCv": 385858,
+        "bsrId": "fashion",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "SB",
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41TLs5MNYVL._AC_US200_.jpg",
+        "monthlyRevenue": 8819.51,
+        "monthlySales": 49,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166225011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Board Games",
+        "parent": "B0B9RS48KV",
+        "price": 179.99,
+        "primePrice": -1.0,
+        "rating": 4.5,
+        "ratingDelta": 0,
+        "ratingsCv": 4,
+        "ratingsRate": 8.16,
+        "reviewCount": 677,
+        "salesGrowth": -11.76,
+        "sellerId": "A17IS3V46S4DN9",
+        "sellerName": "2nd Street Electronics",
+        "sellerNation": "US",
+        "sellers": 3,
+        "sku": "Color: Dragon Red",
+        "subcategories": [
+          {
+            "code": "360832011",
+            "label": "Backpacks",
+            "rank": 3387
+          }
+        ],
+        "title": "ENHANCE Collector's Edition Board Game Backpack - Reinforced Rigid Board Game Storage with Padded Shoulder Straps, Carrying Handle, and Accessories Pockets for Dice, Card Games, More (Dragon Red)"
+      },
+      {
+        "asin": "B0B9J5K34S",
+        "availableDate": "2023-03-26",
+        "averagePrice": 179.99,
+        "bestSellingVariant": false,
+        "brand": "ENHANCE",
+        "brandUrl": "/stores/ENHANCEGaming/page/F0F93B96-373A-418B-8642-8447DADA65DC?lp_asin=B0B9J5K34S&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+        "bsr": 404654,
+        "bsrCr": 48.81,
+        "bsrCv": 385858,
+        "bsrId": "fashion",
+        "currency": "USD",
+        "deliveryPrice": -1.0,
+        "dimensionsType": "SB",
+        "fulfillment": "FBA",
+        "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ecoZViBOL._AC_US200_.jpg",
+        "monthlyRevenue": 8819.51,
+        "monthlySales": 49,
+        "monthlySalesScope": "representative_variant",
+        "nodeIdPath": "165793011:166220011:166225011",
+        "nodeLabelPath": "Toys & Games:Games & Accessories:Board Games",
+        "parent": "B0B9RS48KV",
+        "price": 179.99,
+        "primePrice": -1.0,
+        "rating": 4.5,
+        "ratingDelta": 0,
+        "ratingsCv": 4,
+        "ratingsRate": 8.16,
+        "reviewCount": 677,
+        "salesGrowth": -11.76,
+        "sellerId": "A17IS3V46S4DN9",
+        "sellerName": "2nd Street Electronics",
+        "sellerNation": "US",
+        "sellers": 3,
+        "sku": "Color: Dragon Green",
+        "subcategories": [
+          {
+            "code": "360832011",
+            "label": "Backpacks",
+            "rank": 3387
+          }
+        ],
+        "title": "ENHANCE Collector's Edition Board Game Backpack - Reinforced Rigid Board Game Storage with Padded Shoulder Straps, Carrying Handle, and Accessories Pockets for Dice, Card Games, More (Dragon Green)"
+      }
+    ],
+    "products_total": null,
+    "reviews": {
+      "B08X99TX8G": {
+        "reviews": [
+          {
+            "author": "Gregory Downing",
+            "content": "Awesomeness on a awesome level.",
+            "date": "2026-10-28",
+            "purchased": true,
+            "reviewId": "USR38G00KF7N666M",
+            "skus": [
+              "Color: Brown",
+              "Size: Small"
+            ],
+            "star": 5,
+            "title": "Awesome 😎",
+            "vine": false
+          },
+          {
+            "author": "Ron",
+            "content": "Bought as a gift for my nephew. I taught his dad how to play when we were young and now taught him. He loves it.",
+            "date": "2026-10-25",
+            "purchased": true,
+            "reviewId": "USRS90EI64EHAMF",
+            "skus": [
+              "Color: Brown",
+              "Size: Medium"
+            ],
+            "star": 5,
+            "title": "Nice",
+            "vine": false
+          },
+          {
+            "author": "EladLending",
+            "content": "Perfect size for travel. Soft inside playing surface deadens the racket from throwing dice. I safeguard against it accidentally opening with a rubber band.",
+            "date": "2026-10-17",
+            "purchased": true,
+            "reviewId": "USR2VS0FMKEEL6X1",
+            "skus": [
+              "Color: Brown",
+              "Size: Small"
+            ],
+            "star": 5,
+            "title": "Excellent Backyard Set for travel",
+            "vine": false
+          },
+          {
+            "author": "Lisa S",
+            "content": "This is a lovely Backgammon board.  It's the perfect size and it is expensive looking, very visually appealing.  I have played a lot games on it and it is utterly practical for playing Backgammon.  There are extra dice, extra pieces, an instructions book, a betting cube, which I never use, and dice shakers.  Everything you need to play the game.  It's great.  The box is coming apart.",
+            "date": "2026-09-18",
+            "purchased": true,
+            "reviewId": "USR252C7O7T51SR",
+            "skus": [
+              "Color: Brown",
+              "Size: Medium"
+            ],
+            "star": 5,
+            "title": "It's great!",
+            "vine": false
+          },
+          {
+            "author": "Amazon Customer",
+            "content": "Very happy with the size of the board and the quality of the pieces.",
+            "date": "2026-09-09",
+            "purchased": true,
+            "reviewId": "USR18JVAP9OIS0D3",
+            "skus": [
+              "Color: Brown",
+              "Size: Large"
+            ],
+            "star": 5,
+            "title": "Well made! It's perfect❤️",
+            "vine": false
+          },
+          {
+            "author": "Nicole Defazio",
+            "content": "Good quality and good game. Love it. It’s kinda big to be portable but not impossible",
+            "date": "2026-09-08",
+            "purchased": true,
+            "reviewId": "USR1TUUR042WR21F",
+            "skus": [
+              "Color: Brown",
+              "Size: Medium"
+            ],
+            "star": 5,
+            "title": "Good",
+            "vine": false
+          },
+          {
+            "author": "Hobat WA",
+            "content": "While the Board itself is great the checkers look used and old.  They are of cheap plastic, not wrapped for shipping.  So each checker has been scraping and rolling against each other for however long. Pretty disappointing for a large board costing $60. I might actually return it.",
+            "date": "2026-07-12",
+            "images": [
+              "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61s3Fb1xa2L._SY88.jpg",
+              "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71y69Hfu6oL._SY88.jpg"
+            ],
+            "purchased": true,
+            "reviewId": "USR2DNT53CKL7CWB",
+            "skus": [
+              "Color: Brown",
+              "Size: Large"
+            ],
+            "star": 2,
+            "title": "CHEAP PLASTIC Checkers",
+            "vine": false
+          },
+          {
+            "author": "anon63",
+            "content": "This was a gift for my daughter. Good quality",
+            "date": "2026-07-03",
+            "purchased": true,
+            "reviewId": "USR6GW62C54D925",
+            "skus": [],
+            "star": 5,
+            "title": "Backgammon game",
+            "vine": false
+          },
+          {
+            "author": "Kristin C",
+            "content": "Stitching on board off making the checkers not move smoothe",
+            "date": "2026-06-22",
+            "images": [
+              "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81S1e1VgnxL._SY88.jpg"
+            ],
+            "purchased": true,
+            "reviewId": "USR11M69XYO7L8N6",
+            "skus": [
+              "Color: Brown",
+              "Size: Large"
+            ],
+            "star": 3,
+            "title": "Poor quality",
+            "vine": false
+          },
+          {
+            "author": "beardy",
+            "content": "Ridiculously low quality. One month old and it already has the stripes pealing upward and the outside fake leather is not holding up. Spend your money on a better set.",
+            "date": "2026-06-21",
+            "purchased": true,
+            "reviewId": "USR24I1E69SPRKAU",
+            "skus": [
+              "Color: Purple",
+              "Size: Large"
+            ],
+            "star": 1,
+            "title": "Very low quality backgammon set.",
+            "vine": false
+          },
+          {
+            "author": "Amazon Customer",
+            "content": "Just like the originals back in the 1970's. It a game board with the same quality that the professionals use.",
+            "date": "2026-06-15",
+            "purchased": true,
+            "reviewId": "USR25AGXN6EM3UM",
+            "skus": [
+              "Color: Brown",
+              "Size: Large"
+            ],
+            "star": 5,
+            "title": "Quality made for life.",
+            "vine": false
+          },
+          {
+            "author": "Vicki Brown",
+            "content": "Great game.",
+            "date": "2026-06-15",
+            "purchased": true,
+            "reviewId": "USR3THUCZ6HRQ1M4",
+            "skus": [
+              "Color: Purple",
+              "Size: Small"
+            ],
+            "star": 5,
+            "title": "Backgammon",
+            "vine": false
+          },
+          {
+            "author": "MISS APRIL",
+            "content": "Nice set, play with the family.",
+            "date": "2026-06-14",
+            "purchased": true,
+            "reviewId": "USR3GXDAQ9DG3JRF",
+            "skus": [
+              "Color: Brown",
+              "Size: Large"
+            ],
+            "star": 5,
+            "title": "Good quality",
+            "vine": false
+          },
+          {
+            "author": "DPH",
+            "content": "Love our new backgammon board. Well made & portable",
+            "date": "2026-06-11",
+            "purchased": true,
+            "reviewId": "USRO07UC1TU92TK",
+            "skus": [
+              "Color: Brown",
+              "Size: Medium"
+            ],
+            "star": 5,
+            "title": "Great",
+            "vine": false
+          },
+          {
+            "author": "Eric Gudde",
+            "content": "Just as advertised! Great Quality",
+            "date": "2026-05-25",
+            "purchased": true,
+            "reviewId": "USRX5CO7PWDOIA",
+            "skus": [
+              "Color: Black",
+              "Size: Medium"
+            ],
+            "star": 5,
+            "title": "Great Quality",
+            "vine": false
+          }
+        ],
+        "collection_status": "STALE",
+        "coverage": "2026-05-25 ~ 2026-10-28",
+        "total_stored": 283
+      }
+    }
+  },
+  "keyword_dimensions": {
+    "keyword": "board game accessories",
+    "marketplace": "US",
+    "dimensions": {
+      "traffic_level": "C",
+      "latest_search_volume": 2245,
+      "yearly_growth": -0.0201,
+      "three_month_growth": -0.0691,
+      "purchase_rate": 0.0636,
+      "asin_count": 100,
+      "asin_count_note": "首屏样本",
+      "aba_top3_click_share": 0.2206
+    },
+    "relevance_samples": [
+      "Premium Backgammon 15 Inches Medium Blue - Backgam",
+      "8 Packs XL Toy Storage Bags, Reusable Clear PVC Bo",
+      "8 Packs Toy Storage Bags, Reusable Clear PVC Board",
+      "8 Packs Toy Storage Bags, Reusable Clear PVC Board",
+      "8 Packs XL Toy Storage Bags, Reusable Clear PVC Bo",
+      "4-Pack Mahjong Cards 2026, Large Print American Ma",
+      "Preppy Pink Western Mahjong Mat for Table 31.5 X 3",
+      "8 Packs Large Toy Storage Bags, Reusable Clear PVC",
+      "8 Packs 8 Colors Toy Storage Bags, Reusable Clear ",
+      "8 Packs 8 Colors Toy Storage Bags, Reusable Clear "
+    ]
+  },
+  "profit": {
+    "price": 22.99,
+    "cost_usd": 0.97,
+    "referral_fee": 3.45,
+    "referral_rate": 15.0,
+    "fba_fee": 4.55,
+    "first_mile_usd": 0.0,
+    "gross_profit": 14.02,
+    "gross_margin": 0.6098,
+    "breakeven_acos": 0.6098,
+    "cpc_cap": 1.4,
+    "cpc": 0.8,
+    "conversion": 0.1,
+    "ad_cost_per_order": 8.0,
+    "profit_after_ad": 6.02
+  },
+  "sourcing": {
+    "products": [
+      {
+        "product_id": "746372483591",
+        "title": "卡垫收纳筒游戏王保护套卡垫收纳筒宝ptcg牌垫桶半垫保护膜",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01YuHAci1sNqFbvpAsZ_!!3277455755-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/746372483591.html?&object_id=746372483591",
+        "similarity_score": 0.974643125,
+        "price": 10.0,
+        "sku_id": 5165677288574,
+        "sku_title": "游戏垫保护收纳桶",
+        "yx_index": 4.1,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "海宁模匠动漫科技有限公司",
+        "sold_count": 2000,
+        "stock_amount": 1067,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "收藏卡牌"
+          }
+        ]
+      },
+      {
+        "product_id": "719177576186",
+        "title": "新PVC塔罗牌套装包含桌布垫板收纳袋说明书卡牌桌上游戏玩具批发",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01uwKWm91PHJhXYD5X2_!!2929341815-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/719177576186.html?&object_id=719177576186",
+        "similarity_score": 0.861570625,
+        "price": 75.0,
+        "sku_id": 5017538701730,
+        "sku_title": "羽毛铃铛套装",
+        "yx_index": 2.58,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "义乌兴槐堂工艺品有限公司",
+        "sold_count": 70,
+        "stock_amount": 99032,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [
+          "下单返拿样费"
+        ],
+        "service_infos": [
+          {
+            "color": "#22AC60",
+            "type": "预计达",
+            "value": "3天达"
+          }
+        ],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "塑料"
+          },
+          {
+            "type": "industryCPV",
+            "value": "桌游牌"
+          },
+          {
+            "type": "industryCPV",
+            "value": "娱乐"
+          }
+        ]
+      },
+      {
+        "product_id": "785411468169",
+        "title": "懒人牌架握牌器纸牌支架桌游卡牌支架卡片收纳盒夹子老人打牌",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01lgJ5zl1JJiBQ3tA8D_!!2541201008-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/785411468169.html?&object_id=785411468169",
+        "similarity_score": 0.83407875,
+        "price": 4.35,
+        "sku_id": 5361671892773,
+        "sku_title": "黑色 OPP袋装",
+        "yx_index": 2.02,
+        "quantity_begin": 10,
+        "unit": "",
+        "supplier": "瑞安市诚跃电子商行",
+        "sold_count": 0,
+        "stock_amount": 24930,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "塑料"
+          },
+          {
+            "type": "industryCPV",
+            "value": "扑克"
+          },
+          {
+            "type": "industryCPV",
+            "value": "多人对战"
+          }
+        ]
+      },
+      {
+        "product_id": "868632564883",
+        "title": "啤酒桌垫 beer bong乒乓球酒杯游戏垫PVC游戏垫",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN0180C1VJ1Nvxncfbr5a_!!2212810641633-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/868632564883.html?&object_id=868632564883",
+        "similarity_score": 0.8311893750000001,
+        "price": 40.0,
+        "sku_id": 5695072652480,
+        "sku_title": "180*60CM",
+        "yx_index": 0.0,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "台州市黄岩朗跃塑料厂",
+        "sold_count": 100,
+        "stock_amount": 49980,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [
+          {
+            "color": "#22AC60",
+            "type": "预计达",
+            "value": "后天达"
+          },
+          {
+            "type": "赊账服务",
+            "value": "先采后付"
+          }
+        ],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "娱乐"
+          }
+        ]
+      },
+      {
+        "product_id": "1072975790992",
+        "title": "木丸子木质儿童玩具早教益智休闲聚会可折叠多合一桌游冰壶保龄球",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01xYpsVnG9n7G1chua_!!2222489050-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/1072975790992.html?&object_id=1072975790992",
+        "similarity_score": 0.821215,
+        "price": 48.5,
+        "sku_id": 6288773711526,
+        "sku_title": "六合一桌面游戏",
+        "yx_index": 1.69,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "浙江木丸子玩具有限公司",
+        "sold_count": 0,
+        "stock_amount": 3000,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "亲子互动"
+          },
+          {
+            "type": "industryCPV",
+            "value": "室内"
+          },
+          {
+            "type": "industryCPV",
+            "value": "中文"
+          }
+        ]
+      },
+      {
+        "product_id": "1086175389939",
+        "title": "新款山海灵石山海经异闻志桌游异兽卡牌灵石代币成人策略聚会桌游",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01j9cNFGNxCPD24uCu_!!2223055878586-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/1086175389939.html?&object_id=1086175389939",
+        "similarity_score": 0.8053743750000001,
+        "price": 26.6,
+        "sku_id": 6140609505215,
+        "sku_title": "山海经-山海灵石",
+        "yx_index": 3.02,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "义乌市银猫电子商务有限公司",
+        "sold_count": 0,
+        "stock_amount": 2000,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "桌游牌"
+          },
+          {
+            "type": "industryCPV",
+            "value": "团建"
+          },
+          {
+            "type": "industryCPV",
+            "value": "中文"
+          }
+        ]
+      },
+      {
+        "product_id": "990566693744",
+        "title": "益智磁力对战棋思维桌游游戏吸铁效应磁吸棋儿童玩具批发14岁以上",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01WEHZXi1fAwIGWB5Kz_!!2218863783967-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/990566693744.html?&object_id=990566693744",
+        "similarity_score": 0.7931506250000001,
+        "price": 7.78,
+        "sku_id": 6124330763553,
+        "sku_title": "磁力棋【黑色20颗】英文彩盒",
+        "yx_index": 3.04,
+        "quantity_begin": 108,
+        "unit": "",
+        "supplier": "汕头市智宝达科技有限公司",
+        "sold_count": 1000,
+        "stock_amount": 114324,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [
+          {
+            "color": "#22AC60",
+            "type": "预计达",
+            "value": "后天达"
+          }
+        ],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "塑料"
+          },
+          {
+            "type": "industryCPV",
+            "value": "桌游牌"
+          },
+          {
+            "type": "industryCPV",
+            "value": "益智"
+          }
+        ]
+      },
+      {
+        "product_id": "962875216144",
+        "title": "冰壶玩具五合一桌面冰球亲子互动游戏儿童益智思维训练棋盘保龄球",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN010R7P2l2BYocqTeI5K_!!2201221798351-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/962875216144.html?&object_id=962875216144",
+        "similarity_score": 0.787109375,
+        "price": 31.4,
+        "sku_id": 5895649476418,
+        "sku_title": "冰壶玩具三合一【基础版】",
+        "yx_index": 2.2,
+        "quantity_begin": 1,
+        "unit": "",
+        "supplier": "汕头市澄海区一六五玩具商行",
+        "sold_count": 40,
+        "stock_amount": 13678,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [
+          {
+            "type": "赊账服务",
+            "value": "先采后付"
+          }
+        ],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "塑料"
+          },
+          {
+            "type": "industryCPV",
+            "value": "互动"
+          },
+          {
+            "type": "industryCPV",
+            "value": "小区"
+          }
+        ]
+      },
+      {
+        "product_id": "764436807926",
+        "title": "现货户外克里比奇纸牌游戏积分本 跨境热销CRIBBAGE棋盘收纳皮套",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01XG2xa32NTZJs7ZkXu_!!2211129659964-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/764436807926.html?&object_id=764436807926",
+        "similarity_score": 0.73359375,
+        "price": 13.5,
+        "sku_id": 5429198602105,
+        "sku_title": "棕色",
+        "yx_index": 2.96,
+        "quantity_begin": 2,
+        "unit": "",
+        "supplier": "深圳市卓越星雅礼品有限公司",
+        "sold_count": 70,
+        "stock_amount": 199999999,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [
+          {
+            "color": "#22AC60",
+            "type": "预计达",
+            "value": "后天达"
+          },
+          {
+            "type": "赊账服务",
+            "value": "先采后付"
+          }
+        ],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "金属"
+          },
+          {
+            "type": "industryCPV",
+            "value": "便携"
+          },
+          {
+            "type": "industryCPV",
+            "value": "游乐园"
+          }
+        ]
+      },
+      {
+        "product_id": "990347236735",
+        "title": "可批发Party桌面游戏道具收纳皮套 户外便携游戏牌塔罗牌色子盒",
+        "image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01YaWEKe1sszOHPY90t_!!3960095823-0-cib.jpg",
+        "detail_url": "https://detail.1688.com/offer/990347236735.html?&object_id=990347236735",
+        "similarity_score": 0.731640625,
+        "price": 10.0,
+        "sku_id": 6179585174029,
+        "sku_title": "咖啡色 17*10（无LOGO）无扑克",
+        "yx_index": 3.66,
+        "quantity_begin": 2,
+        "unit": "",
+        "supplier": "深圳市悠智力行科技有限公司",
+        "sold_count": 0,
+        "stock_amount": 61508,
+        "user_id": "",
+        "member_id": "",
+        "category_id": null,
+        "promotion_tags": [],
+        "service_infos": [],
+        "selling_points": [
+          {
+            "type": "industryCPV",
+            "value": "扑克"
+          },
+          {
+            "type": "industryCPV",
+            "value": "益智"
+          },
+          {
+            "type": "industryCPV",
+            "value": "小区"
+          }
+        ]
+      }
+    ],
+    "image_products": [],
+    "factories": [
+      {
+        "companyName": "汕头市澄海区希喜玩具厂(个体工商户)",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-221983939693902852",
+        "cooperationMode": [
+          "OEM",
+          "其他",
+          "ODM"
+        ],
+        "services": [
+          "来图加工",
+          "来样加工"
+        ],
+        "location": "广东汕头",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "新入驻工厂",
+          "响应及时"
+        ],
+        "satisfiedRate": "高好评率",
+        "monthlyOrders": 71,
+        "supportProofing": false,
+        "score": "56.41350555419922"
+      },
+      {
+        "companyName": "汕头市真好玩玩具有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2210419439903911a7",
+        "cooperationMode": [
+          "OEM"
+        ],
+        "services": [
+          "清加工"
+        ],
+        "location": "广东汕头",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "收录6年",
+          "响应及时"
+        ],
+        "satisfiedRate": "高好评率",
+        "monthlyOrders": 48,
+        "supportProofing": true,
+        "score": "56.79717254638672"
+      },
+      {
+        "companyName": "东莞市长安鸿欢玩具厂（个体工商户）",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-221797441826469461",
+        "cooperationMode": [
+          "OEM",
+          "ODM",
+          "OBM",
+          "CMT"
+        ],
+        "services": [
+          "清加工",
+          "包工包料",
+          "来样加工",
+          "来图加工"
+        ],
+        "location": "广东东莞",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [
+          "产地工厂"
+        ],
+        "recTags": [
+          "收录3年",
+          "响应及时"
+        ],
+        "satisfiedRate": "0",
+        "monthlyOrders": 8,
+        "supportProofing": true,
+        "score": "0.8270114660263062"
+      },
+      {
+        "companyName": "义乌麦卡逗文化创意有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-22164983126671dfb7",
+        "cooperationMode": [
+          "OEM"
+        ],
+        "services": [
+          "清加工",
+          "包工包料",
+          "来样加工",
+          "来图加工"
+        ],
+        "location": "浙江金华",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "收录4年",
+          "回头客多"
+        ],
+        "satisfiedRate": "0",
+        "monthlyOrders": 301,
+        "supportProofing": true,
+        "score": "0.8104763031005859"
+      },
+      {
+        "companyName": "义乌市森悦塑料制品有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=wjwt0120",
+        "cooperationMode": [
+          "OEM"
+        ],
+        "services": [
+          "包工包料",
+          "来样加工",
+          "来图加工"
+        ],
+        "location": "浙江金华",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "收录15年",
+          "回头客多"
+        ],
+        "satisfiedRate": "0",
+        "monthlyOrders": 7,
+        "supportProofing": true,
+        "score": "0.8174896240234375"
+      },
+      {
+        "companyName": "汕头市澄海区蜜优客玩具厂",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2216461089738059ca",
+        "cooperationMode": [
+          "OEM",
+          "ODM",
+          "OBM",
+          "CMT",
+          "其他"
+        ],
+        "services": [
+          "清加工",
+          "包工包料",
+          "来图加工",
+          "来样加工"
+        ],
+        "location": "广东汕头",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "收录3年",
+          "响应及时"
+        ],
+        "satisfiedRate": "高好评率",
+        "monthlyOrders": 14,
+        "supportProofing": true,
+        "score": "57.98237991333008"
+      },
+      {
+        "companyName": "深圳财云达科技有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2220404497048c05ff",
+        "cooperationMode": [
+          "OEM",
+          "其他"
+        ],
+        "services": [
+          "清加工",
+          "来样加工",
+          "来图加工"
+        ],
+        "location": "广东深圳",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "新入驻工厂",
+          "响应及时"
+        ],
+        "satisfiedRate": "高好评率",
+        "monthlyOrders": 52,
+        "supportProofing": true,
+        "score": "59.12645721435547"
+      },
+      {
+        "companyName": "深圳图田智能科技有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-2222231088531eb0cf",
+        "cooperationMode": [
+          "OEM"
+        ],
+        "services": [
+          "清加工",
+          "来样加工",
+          "来图加工"
+        ],
+        "location": "广东深圳",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "新入驻工厂"
+        ],
+        "satisfiedRate": "高好评率",
+        "monthlyOrders": 17,
+        "supportProofing": true,
+        "score": "61.305885314941406"
+      },
+      {
+        "companyName": "义乌市泽钧文化创意有限公司",
+        "companyUrl": "https://sale.1688.com/factory/card.html?memberId=b2b-222299482937387a4b",
+        "cooperationMode": [
+          "OEM",
+          "ODM",
+          "其他"
+        ],
+        "services": [
+          "来图加工"
+        ],
+        "location": "浙江金华",
+        "factoryLevel": "无牌工厂",
+        "factoryType": [],
+        "recTags": [
+          "新入驻工厂",
+          "响应及时"
+        ],
+        "satisfiedRate": "0",
+        "monthlyOrders": 7,
+        "supportProofing": true,
+        "score": "0.8248604536056519"
+      }
+    ]
+  },
+  "inquiry": {
+    "prepared": [
+      {
+        "offerName": "桌游配件垫",
+        "count": "300",
+        "demand": "2色2尺寸，0.3厚天然橡胶+布面"
+      }
+    ],
+    "sent": false
+  },
+  "design_brief": {
+    "product": "board game accessories",
+    "theme": "太空探险",
+    "colors": "",
+    "refs": [],
+    "notes": ""
+  }
+}
