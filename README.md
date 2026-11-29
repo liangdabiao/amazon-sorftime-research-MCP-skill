@@ -4,7 +4,7 @@
 
 感谢大家支持项目，其实我开发了100个skill给大家了： https://agents.liangdabiao.com/
 
-报：[求]找工作/合作 - 在空窗期-有缘的朋友欢迎联系 
+报：[求]找工作/合作 - 在空窗期-有缘的朋友欢迎联系 497070928@qq.com
 
 如果没有key， 也可以试试我这个： https://github.com/liangdabiao/Amazon-Skills-Liang 
 
