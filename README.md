@@ -1,6 +1,6 @@
 # Amazon Sorftime MCP Skills - 亚马逊竞品分析与品类选品工具
 
-基于 Sorftime，Sif，卖家精灵，西柚等MCP 服务和 Agent Skills 的亚马逊分析工具集。
+基于 Sorftime，Sif，卖家精灵，西柚，Pangolinfo 等MCP 服务和 Agent Skills 的亚马逊分析工具集。
 
 感谢大家支持项目，其实我开发了100个skill给大家了： https://agents.liangdabiao.com/
 
@@ -10,7 +10,7 @@
 
 ## 项目简介
 
-本项目配置了 Sorftime、Sif、西柚洞察、卖家精灵等跨境电商数据服务的 MCP (Model Context Protocol) 服务器，并开发了十个核心技能：
+本项目配置了 Sorftime、Sif、西柚洞察、卖家精灵、Pangolinfo 等跨境电商数据服务的 MCP (Model Context Protocol) 服务器，并开发了十一个核心技能：
 
 | 技能 | 分析对象 | 命令 | 用途 |
 |------|----------|------|------|
@@ -23,6 +23,7 @@
 | `xiyou-insight` | 竞品流量与广告 | `/xiyou-insight` | 基于西柚MCP的7大场景分析：广告监控、流量缺口、竞品拆解、新品推广、广告预算、关键词库 |
 | `sellersprite-amazon-research` | 全链路数据调研 | `/product-research`, `/market-analysis`, `/competitor-analysis`, `/keyword-research`, `/listing-optimizer`, `/traffic-analysis`, `/opportunity-finder`, `/review-insights`, `/pricing-strategy`, `/ad-optimizer` | 基于卖家精灵MCP **v2** 的31个工具完成选品分析、关键词研究、竞品监控、市场分析、定价策略、评论分析、广告优化、流量分析、Listing优化和蓝海机会挖掘（v1 已于 2026-12-08 下线，已全面迁移） |
 | `amazon-listing-builder` | Listing打造与优化 | `/listing-builder`, `/listing-title`, `/listing-bullets`, `/listing-aplus`, `/listing-st`, `/alexa-qa`, `/listing-audit` | 基于Cosmo语义算法+Alexa/Rufus对话式购物趋势的八步工作流，从词库到QA全链路打造爆款Listing |
+| `pangolinfo-amazon-research` 🆕 | 实时数据核验 | `/pangolinfo-amazon-research` | 基于Pangolinfo MCP的实时兜底：Sorftime查不到ASIN时核验产品详情、分页评论挖痛点、新鲜榜单/类目扫描、US/JP利润测算（需自备Pangolinfo API Key，见下文） |
 | `1688-xuanpin-sourcing` 🆕 | 跨境选品×1688寻源 | `python SKILLS/skills/1688-xuanpin-sourcing/cli.py <command>`（详见其 SKILL.md） | 自研编排技能：卖家精灵 MCP v2 市场调研（词趋势/ASIN池/评论）+ 四维度看词（流量等级/蓝海度/ABA垄断度）+ 本地算账（毛利率/保本ACoS/CPC上限）+ 编排 1688 技能族找货找厂批量询盘 + 图案设计简报。**依赖**：1688-product-find、1688-source-suppliers、1688-sourcing-inquiry 三个兄弟技能（安装说明见其 README） |
 
 ### 核心功能
@@ -156,6 +157,15 @@
 - `market_report.html` - HTML可视化报告（自动配套生成）
 - `research_data.json` - API原始数据
 
+#### Pangolinfo 实时数据核验 (pangolinfo-amazon-research) 🆕
+- **定位（与 Sorftime 分工）**: Sorftime/Sif/西柚/卖家精灵管数据库侧的估算销量、流量词、ABA 与类目报告；Pangolinfo 管实时核验——产品详情、分页评论、实时搜索、畅销/新品榜单、类目商品列表与利润测算。Sorftime 查不到的 ASIN（返回"未查询到对应产品"）或价格/评分/评论可能已过期时，用它兜底核验
+- **单 ASIN 实时核验**: `get_amazon_product` 取实时标题、价格、评分、BSR、五点与变体，与 Sorftime 数据库值对账并标注来源
+- **评论痛点深挖**: `get_amazon_reviews` 分页抓取最新评论（可按关键词过滤主题），补数据库快照之外的样本
+- **新鲜榜单/类目扫描**: `list_bestsellers` / `list_new_releases` / `list_category_products` 取当前榜单与类目商品（`search_categories` 先定位类目）
+- **利润测算**: `calculate_amazon_profit` 对比 US/JP 的 FBA 与自发货费用、利润与利润率（固定 5 points，至少预留 210 秒，超时不要自动重提，先查额度记录）
+- **计费**: 先用免费的 `pangolinfo_capabilities` 确认实时工具目录与参数；业务工具按 points 计费（如产品详情 1 point/页、评论 5 points/页），完整参数与站点取值见 `SKILLS/skills/pangolinfo-amazon-research/references/pangolinfo-mcp-api.md`
+- **获取 API Key**: 到 [www.pangolinfo.com](https://www.pangolinfo.com/) 注册后获取，把你自己的 key 填入 `.mcp.json` 的 `pangolinfo` 条目（仓库里只放占位符 `YOUR_API_KEY`，切勿提交真实 key）；产品页：[Amazon Data MCP](https://www.pangolinfo.com/amazon-data-mcp/)
+
 #### 跨境选品×1688寻源 (1688-xuanpin-sourcing) 🆕
 - **市场调研**: 卖家精灵 MCP v2 查核心词趋势、ASIN 商品池、头部评论（每次输出带计费额度）
 - **四维度看词**: 流量等级 S/A/B/C/D + 蓝海度 + ABA 前三垄断度 + 相关性素材
@@ -236,6 +246,8 @@
   }
 }
 ```
+
+Pangolinfo（可选，实时数据核验）：到 [www.pangolinfo.com](https://www.pangolinfo.com/) 注册获取 API Key，然后更新 `.mcp.json` 中已预置的 `pangolinfo` 条目（`https://mcp.pangolinfo.com/mcp`，header `Authorization: Bearer <YOUR_API_KEY>`）；只支持 URL 的客户端可用 `?api_key=` 形式。仓库内只保留占位符，切勿提交真实 key。详见 [Amazon Data MCP 产品页](https://www.pangolinfo.com/amazon-data-mcp/) 与上文「Pangolinfo 实时数据核验」一节。
 
 ### 使用分析技能
 
@@ -539,6 +551,10 @@ amazon-mcp/
 │       │       ├── competitor_lookup.md
 │       │       ├── keyword_miner.md
 │       │       └── asin_detail.md
+│       ├── pangolinfo-amazon-research/  # Pangolinfo实时数据核验技能
+│       │   ├── SKILL.md
+│       │   └── references/
+│       │       └── pangolinfo-mcp-api.md
 │       ├── amazon-listing-builder/        # Listing打造与优化技能
 │       │   ├── skill.md
 │       │   ├── README.md
@@ -633,6 +649,7 @@ A: Sorftime 数据库覆盖有限，先使用 `product_detail` 验证 ASIN。如
 1. 使用 `product_search` 搜索相关关键词
 2. 确认是正确的亚马逊站点
 3. 确认 ASIN 格式正确（10位字母数字）
+4. 若以上都无结果，可用 Pangolinfo 的 `get_amazon_product` 实时核验该 ASIN 在对应站点是否存在（需先配置 Pangolinfo API Key，见「Pangolinfo 实时数据核验」一节）
 
 ### Q: 报告中出现乱码？
 
@@ -645,6 +662,11 @@ A: 确保安装了 `xlsxwriter` 库：`pip install xlsxwriter`
 ---
 
 ## 更新日志
+
+### v3.1 (2026-12-25)
+- **新增**: pangolinfo-amazon-research Pangolinfo实时数据核验技能（草案）
+- **新增**: `.mcp.json` 预置 `pangolinfo` 服务器条目（`https://mcp.pangolinfo.com/mcp`，仅占位符 `YOUR_API_KEY`，真实 key 由使用者自备）
+- **定位**: 与 Sorftime 分工的实时兜底——ASIN 查不到时核验产品详情、分页评论挖痛点、新鲜榜单/类目扫描、US/JP利润测算
 
 ### v3.0 (2026-07-08)
 - **新增**: amazon-listing-builder Listing打造与优化技能
@@ -742,9 +764,10 @@ MIT License
 - Sorftime 官网: https://www.sorftime.com
 - sif 官网: https://www.sif.com/
 - 西柚洞察: https://www.xydc.com
+- Pangolinfo 官网: https://www.pangolinfo.com （Amazon Data MCP: https://www.pangolinfo.com/amazon-data-mcp/）
 - Claude Code 文档: https://claude.ai/code
 - Linux.do佬友支持: https://linux.do/
 
 ---
 
-*最后更新: 2026-07-04*
+*最后更新: 2026-12-25*
